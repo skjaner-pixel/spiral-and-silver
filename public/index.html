@@ -84,4 +84,6 @@ $('copyBrief').onclick=async()=>{try{await navigator.clipboard.writeText($('brie
 $('downloadBrief').onclick=()=>{const url=URL.createObjectURL(new Blob([$('brief').value],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='spiral-silver-reading-brief.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),500);};
 
 view('store');
+</script><script>
+(async()=>{try{const r=await fetch('/site-content.json',{signal:AbortSignal.timeout(2500),cache:'no-cache'});if(!r.ok)return;const m=await r.json();for(const f of m.fields||[]){if(!Object.hasOwn(m.values||{},f.id)||typeof m.values[f.id]!=='string')continue;const e=document.querySelector(f.selector);if(e&&e.closest('#store')&&!e.closest('form')&&!e.querySelector('input,button,select,textarea'))e.textContent=m.values[f.id]}}catch(e){console.warn('Optional website copy could not load; using built-in copy.')}})();
 </script></body></html>
