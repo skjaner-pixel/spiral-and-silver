@@ -1,0 +1,486 @@
+{
+  "name": "The Argent Universe",
+  "artist": "Pamela Colman Smith",
+  "vectorization": "Immanuelle",
+  "source": "https://commons.wikimedia.org/wiki/Category:Vectorized_Tarot_by_Immanuelle",
+  "rights": "Sampled source files marked Public Domain Mark 1.0; see each file description for its own status.",
+  "treatment": {
+    "type": "SVG color matrix (sRGB), applied on display",
+    "matrix": ".562 .235 .024 0 .12  .071 .744 .024 0 .10  .065 .217 .478 0 .22  0 0 0 1 0"
+  },
+  "cards": [
+    {
+      "name": "The Fool",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_00_Fool.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/RWS_Tarot_00_Fool.svg/500px-RWS_Tarot_00_Fool.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/RWS_Tarot_00_Fool.svg"
+    },
+    {
+      "name": "The Magician",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_01_Magician.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/RWS_Tarot_01_Magician.svg/500px-RWS_Tarot_01_Magician.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/RWS_Tarot_01_Magician.svg"
+    },
+    {
+      "name": "The High Priestess",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_02_High_Priestess.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/RWS_Tarot_02_High_Priestess.svg/500px-RWS_Tarot_02_High_Priestess.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/RWS_Tarot_02_High_Priestess.svg"
+    },
+    {
+      "name": "The Empress",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_03_Empress.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/RWS_Tarot_03_Empress.svg/500px-RWS_Tarot_03_Empress.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/RWS_Tarot_03_Empress.svg"
+    },
+    {
+      "name": "The Emperor",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_04_Emperor.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/RWS_Tarot_04_Emperor.svg/500px-RWS_Tarot_04_Emperor.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/RWS_Tarot_04_Emperor.svg"
+    },
+    {
+      "name": "The Hierophant",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_05_Hierophant.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/RWS_Tarot_05_Hierophant.svg/500px-RWS_Tarot_05_Hierophant.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/RWS_Tarot_05_Hierophant.svg"
+    },
+    {
+      "name": "The Lovers",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_06_Lovers.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/RWS_Tarot_06_Lovers.svg/500px-RWS_Tarot_06_Lovers.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/RWS_Tarot_06_Lovers.svg"
+    },
+    {
+      "name": "The Chariot",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_07_Chariot.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/RWS_Tarot_07_Chariot.svg/500px-RWS_Tarot_07_Chariot.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/RWS_Tarot_07_Chariot.svg"
+    },
+    {
+      "name": "Strength",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_08_Strength.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/RWS_Tarot_08_Strength.svg/500px-RWS_Tarot_08_Strength.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/RWS_Tarot_08_Strength.svg"
+    },
+    {
+      "name": "The Hermit",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_09_Hermit.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/RWS_Tarot_09_Hermit.svg/500px-RWS_Tarot_09_Hermit.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/RWS_Tarot_09_Hermit.svg"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_10_Wheel_of_Fortune.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/RWS_Tarot_10_Wheel_of_Fortune.svg/500px-RWS_Tarot_10_Wheel_of_Fortune.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/RWS_Tarot_10_Wheel_of_Fortune.svg"
+    },
+    {
+      "name": "Justice",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_11_Justice.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/RWS_Tarot_11_Justice.svg/500px-RWS_Tarot_11_Justice.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/RWS_Tarot_11_Justice.svg"
+    },
+    {
+      "name": "The Hanged Man",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_12_Hanged_Man.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/RWS_Tarot_12_Hanged_Man.svg/500px-RWS_Tarot_12_Hanged_Man.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/RWS_Tarot_12_Hanged_Man.svg"
+    },
+    {
+      "name": "Death",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_13_Death.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/RWS_Tarot_13_Death.svg/500px-RWS_Tarot_13_Death.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/RWS_Tarot_13_Death.svg"
+    },
+    {
+      "name": "Temperance",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_14_Temperance.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/RWS_Tarot_14_Temperance.svg/500px-RWS_Tarot_14_Temperance.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/RWS_Tarot_14_Temperance.svg"
+    },
+    {
+      "name": "The Devil",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_15_Devil.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/RWS_Tarot_15_Devil.svg/500px-RWS_Tarot_15_Devil.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/RWS_Tarot_15_Devil.svg"
+    },
+    {
+      "name": "The Tower",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_16_Tower.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/RWS_Tarot_16_Tower.svg/500px-RWS_Tarot_16_Tower.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/RWS_Tarot_16_Tower.svg"
+    },
+    {
+      "name": "The Star",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_17_Star.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/RWS_Tarot_17_Star.svg/500px-RWS_Tarot_17_Star.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/RWS_Tarot_17_Star.svg"
+    },
+    {
+      "name": "The Moon",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_18_Moon.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/RWS_Tarot_18_Moon.svg/500px-RWS_Tarot_18_Moon.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/RWS_Tarot_18_Moon.svg"
+    },
+    {
+      "name": "The Sun",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_19_Sun.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/RWS_Tarot_19_Sun.svg/500px-RWS_Tarot_19_Sun.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/RWS_Tarot_19_Sun.svg"
+    },
+    {
+      "name": "Judgement",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_20_Judgement.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/RWS_Tarot_20_Judgement.svg/500px-RWS_Tarot_20_Judgement.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/RWS_Tarot_20_Judgement.svg"
+    },
+    {
+      "name": "The World",
+      "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_21_World.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/RWS_Tarot_21_World.svg/500px-RWS_Tarot_21_World.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/RWS_Tarot_21_World.svg"
+    },
+    {
+      "name": "Ace of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands01.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wands01.svg/500px-Wands01.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wands01.svg"
+    },
+    {
+      "name": "Two of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands02.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Wands02.svg/500px-Wands02.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Wands02.svg"
+    },
+    {
+      "name": "Three of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands03.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Wands03.svg/500px-Wands03.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Wands03.svg"
+    },
+    {
+      "name": "Four of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands04.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wands04.svg/500px-Wands04.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Wands04.svg"
+    },
+    {
+      "name": "Five of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands05.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wands05.svg/500px-Wands05.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Wands05.svg"
+    },
+    {
+      "name": "Six of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands06.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wands06.svg/500px-Wands06.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Wands06.svg"
+    },
+    {
+      "name": "Seven of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands07.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wands07.svg/500px-Wands07.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Wands07.svg"
+    },
+    {
+      "name": "Eight of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands08.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Wands08.svg/500px-Wands08.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Wands08.svg"
+    },
+    {
+      "name": "Nine of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands09.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Wands09.svg/500px-Wands09.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Wands09.svg"
+    },
+    {
+      "name": "Ten of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands10.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Wands10.svg/500px-Wands10.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Wands10.svg"
+    },
+    {
+      "name": "Page of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands11.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Wands11.svg/500px-Wands11.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/03/Wands11.svg"
+    },
+    {
+      "name": "Knight of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands12.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wands12.svg/500px-Wands12.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Wands12.svg"
+    },
+    {
+      "name": "Queen of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands13.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wands13.svg/500px-Wands13.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Wands13.svg"
+    },
+    {
+      "name": "King of Wands",
+      "source": "https://commons.wikimedia.org/wiki/File:Wands14.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Wands14.svg/500px-Wands14.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Wands14.svg"
+    },
+    {
+      "name": "Ace of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups01.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cups01.svg/500px-Cups01.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Cups01.svg"
+    },
+    {
+      "name": "Two of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups02.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cups02.svg/500px-Cups02.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/Cups02.svg"
+    },
+    {
+      "name": "Three of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups03.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cups03.svg/500px-Cups03.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Cups03.svg"
+    },
+    {
+      "name": "Four of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups04.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cups04.svg/500px-Cups04.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Cups04.svg"
+    },
+    {
+      "name": "Five of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups05.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cups05.svg/500px-Cups05.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Cups05.svg"
+    },
+    {
+      "name": "Six of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups06.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cups06.svg/500px-Cups06.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Cups06.svg"
+    },
+    {
+      "name": "Seven of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups07.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Cups07.svg/500px-Cups07.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Cups07.svg"
+    },
+    {
+      "name": "Eight of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups08.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cups08.svg/500px-Cups08.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cups08.svg"
+    },
+    {
+      "name": "Nine of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups09.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cups09.svg/500px-Cups09.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Cups09.svg"
+    },
+    {
+      "name": "Ten of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups10.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Cups10.svg/500px-Cups10.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Cups10.svg"
+    },
+    {
+      "name": "Page of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups11.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Cups11.svg/500px-Cups11.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Cups11.svg"
+    },
+    {
+      "name": "Knight of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups12.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Cups12.svg/500px-Cups12.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Cups12.svg"
+    },
+    {
+      "name": "Queen of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups13.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cups13.svg/500px-Cups13.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cups13.svg"
+    },
+    {
+      "name": "King of Cups",
+      "source": "https://commons.wikimedia.org/wiki/File:Cups14.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cups14.svg/500px-Cups14.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cups14.svg"
+    },
+    {
+      "name": "Ace of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords01.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Swords01.svg/500px-Swords01.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Swords01.svg"
+    },
+    {
+      "name": "Two of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords02.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Swords02.svg/500px-Swords02.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Swords02.svg"
+    },
+    {
+      "name": "Three of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords03.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Swords03.svg/500px-Swords03.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Swords03.svg"
+    },
+    {
+      "name": "Four of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords04.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Swords04.svg/500px-Swords04.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Swords04.svg"
+    },
+    {
+      "name": "Five of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords05.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Swords05.svg/500px-Swords05.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Swords05.svg"
+    },
+    {
+      "name": "Six of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords06.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Swords06.svg/500px-Swords06.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Swords06.svg"
+    },
+    {
+      "name": "Seven of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords07.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Swords07.svg/500px-Swords07.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Swords07.svg"
+    },
+    {
+      "name": "Eight of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords08.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Swords08.svg/500px-Swords08.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Swords08.svg"
+    },
+    {
+      "name": "Nine of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords09.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Swords09.svg/500px-Swords09.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Swords09.svg"
+    },
+    {
+      "name": "Ten of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords10.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Swords10.svg/500px-Swords10.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/49/Swords10.svg"
+    },
+    {
+      "name": "Page of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords11.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Swords11.svg/500px-Swords11.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Swords11.svg"
+    },
+    {
+      "name": "Knight of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords12.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Swords12.svg/500px-Swords12.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Swords12.svg"
+    },
+    {
+      "name": "Queen of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords13.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Swords13.svg/500px-Swords13.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Swords13.svg"
+    },
+    {
+      "name": "King of Swords",
+      "source": "https://commons.wikimedia.org/wiki/File:Swords14.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Swords14.svg/500px-Swords14.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Swords14.svg"
+    },
+    {
+      "name": "Ace of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents01.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Pents01.svg/500px-Pents01.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Pents01.svg"
+    },
+    {
+      "name": "Two of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents02.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Pents02.svg/500px-Pents02.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Pents02.svg"
+    },
+    {
+      "name": "Three of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents03.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Pents03.svg/500px-Pents03.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pents03.svg"
+    },
+    {
+      "name": "Four of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents04.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Pents04.svg/500px-Pents04.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pents04.svg"
+    },
+    {
+      "name": "Five of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents05.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pents05.svg/500px-Pents05.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pents05.svg"
+    },
+    {
+      "name": "Six of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents06.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pents06.svg/500px-Pents06.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Pents06.svg"
+    },
+    {
+      "name": "Seven of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents07.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Pents07.svg/500px-Pents07.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Pents07.svg"
+    },
+    {
+      "name": "Eight of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents08.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pents08.svg/500px-Pents08.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Pents08.svg"
+    },
+    {
+      "name": "Nine of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents09.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pents09.svg/500px-Pents09.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pents09.svg"
+    },
+    {
+      "name": "Ten of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents10.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pents10.svg/500px-Pents10.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Pents10.svg"
+    },
+    {
+      "name": "Page of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents11.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pents11.svg/500px-Pents11.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Pents11.svg"
+    },
+    {
+      "name": "Knight of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents12.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Pents12.svg/500px-Pents12.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/Pents12.svg"
+    },
+    {
+      "name": "Queen of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents13.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Pents13.svg/500px-Pents13.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/Pents13.svg"
+    },
+    {
+      "name": "King of Pentacles",
+      "source": "https://commons.wikimedia.org/wiki/File:Pents14.svg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pents14.svg/500px-Pents14.svg.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pents14.svg"
+    }
+  ],
+  "cardBack": {
+    "source": "https://commons.wikimedia.org/wiki/File:Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.svg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.svg/500px-Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.svg.png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Waite%E2%80%93Smith_Tarot_Roses_and_Lilies_cropped.svg"
+  }
+}
