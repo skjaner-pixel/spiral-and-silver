@@ -1,6 +1,6 @@
 {
   "name": "The Spiral Meridian",
-  "style": "Uniform indigo with silver-white minimalist, Rider–Waite–Smith-inspired symbolic compositions; card-specific arrangements and consistent suit glyphs.",
+  "style": "Midnight violet, silver constellation linework, one spiral galaxy per card, minimalist traditional tarot motifs",
   "card_back": "svg/card-back.svg",
   "cards": [
     {
@@ -1108,5 +1108,6 @@
     "cups": "Emotion and connection",
     "swords": "Thought and truth",
     "pentacles": "Material life and resources"
-  }
+  },
+  "designVersion": "celestial-2026-12-13"
 }
