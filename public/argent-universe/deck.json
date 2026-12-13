@@ -5,8 +5,9 @@
   "source": "https://commons.wikimedia.org/wiki/Category:Vectorized_Tarot_by_Immanuelle",
   "rights": "Sampled source files marked Public Domain Mark 1.0; see each file description for its own status.",
   "treatment": {
-    "type": "SVG color matrix (sRGB), applied on display",
-    "matrix": ".562 .235 .024 0 .12  .071 .744 .024 0 .10  .065 .217 .478 0 .22  0 0 0 1 0"
+    "type": "Browser-generated per-pixel indigo/lavender/silver palette; muted rose, sage and champagne accents; SVG color matrix fallback",
+    "matrix": ".39 .28 .16 0 .10  .13 .36 .23 0 .075  .26 .32 .25 0 .16  0 0 0 1 0",
+    "labels": "Major Arcana only: standardized bottom title; Minor Arcana title strips cropped and numbered pips cleaned where canvas access permits; fallback crops number band."
   },
   "cards": [
     {
