@@ -1,6 +1,6 @@
 {
   "name": "The Spiral Meridian",
-  "style": "Uniform deep indigo and silver-white linework; integrated celestial symbolism, unobstructed suit icons, restrained spiral details",
+  "style": "Uniform indigo with silver-white minimalist, Rider–Waite–Smith-inspired symbolic compositions; card-specific arrangements and consistent suit glyphs.",
   "card_back": "svg/card-back.svg",
   "cards": [
     {
@@ -10,7 +10,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-fool.svg",
-      "vector": "svg/the-fool.svg"
+      "vector": "svg/the-fool.svg",
+      "symbolism": {
+        "meaning": "Beginnings, openness",
+        "symbols": "Cliff, traveler, guiding star",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-magician",
@@ -19,7 +24,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-magician.svg",
-      "vector": "svg/the-magician.svg"
+      "vector": "svg/the-magician.svg",
+      "symbolism": {
+        "meaning": "Agency, manifestation",
+        "symbols": "Infinity, four suit implements, table",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-high-priestess",
@@ -28,7 +38,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-high-priestess.svg",
-      "vector": "svg/the-high-priestess.svg"
+      "vector": "svg/the-high-priestess.svg",
+      "symbolism": {
+        "meaning": "Intuition, mystery",
+        "symbols": "Two pillars, crescent, veil",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-empress",
@@ -37,7 +52,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-empress.svg",
-      "vector": "svg/the-empress.svg"
+      "vector": "svg/the-empress.svg",
+      "symbolism": {
+        "meaning": "Nurture, abundance",
+        "symbols": "Growing plants, crown, flowing water",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-emperor",
@@ -46,7 +66,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-emperor.svg",
-      "vector": "svg/the-emperor.svg"
+      "vector": "svg/the-emperor.svg",
+      "symbolism": {
+        "meaning": "Authority, structure",
+        "symbols": "Crown, throne, square",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-hierophant",
@@ -55,7 +80,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-hierophant.svg",
-      "vector": "svg/the-hierophant.svg"
+      "vector": "svg/the-hierophant.svg",
+      "symbolism": {
+        "meaning": "Tradition, guidance",
+        "symbols": "Arch, crossed keys, spiritual authority",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-lovers",
@@ -64,7 +94,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-lovers.svg",
-      "vector": "svg/the-lovers.svg"
+      "vector": "svg/the-lovers.svg",
+      "symbolism": {
+        "meaning": "Union, values, choice",
+        "symbols": "Two intersecting circles beneath a star",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-chariot",
@@ -73,7 +108,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-chariot.svg",
-      "vector": "svg/the-chariot.svg"
+      "vector": "svg/the-chariot.svg",
+      "symbolism": {
+        "meaning": "Direction, willpower",
+        "symbols": "Chariot, opposing forces, guiding star",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "strength",
@@ -82,7 +122,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/strength.svg",
-      "vector": "svg/strength.svg"
+      "vector": "svg/strength.svg",
+      "symbolism": {
+        "meaning": "Courage, compassion",
+        "symbols": "Lion face, infinity",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-hermit",
@@ -91,7 +136,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-hermit.svg",
-      "vector": "svg/the-hermit.svg"
+      "vector": "svg/the-hermit.svg",
+      "symbolism": {
+        "meaning": "Solitude, inner guidance",
+        "symbols": "Lantern with star",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "wheel-of-fortune",
@@ -100,7 +150,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/wheel-of-fortune.svg",
-      "vector": "svg/wheel-of-fortune.svg"
+      "vector": "svg/wheel-of-fortune.svg",
+      "symbolism": {
+        "meaning": "Cycles, change",
+        "symbols": "Wheel with spiral motion",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "justice",
@@ -109,7 +164,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/justice.svg",
-      "vector": "svg/justice.svg"
+      "vector": "svg/justice.svg",
+      "symbolism": {
+        "meaning": "Fairness, accountability",
+        "symbols": "Balanced scales and upright sword",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-hanged-man",
@@ -118,7 +178,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-hanged-man.svg",
-      "vector": "svg/the-hanged-man.svg"
+      "vector": "svg/the-hanged-man.svg",
+      "symbolism": {
+        "meaning": "Surrender, new perspective",
+        "symbols": "Suspended inverted figure and halo",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "death",
@@ -127,7 +192,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/death.svg",
-      "vector": "svg/death.svg"
+      "vector": "svg/death.svg",
+      "symbolism": {
+        "meaning": "Transformation, endings",
+        "symbols": "Fading moon, new sprout, spiral of renewal",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "temperance",
@@ -136,7 +206,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/temperance.svg",
-      "vector": "svg/temperance.svg"
+      "vector": "svg/temperance.svg",
+      "symbolism": {
+        "meaning": "Balance, integration",
+        "symbols": "Two vessels joined by flowing water",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-devil",
@@ -145,7 +220,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-devil.svg",
-      "vector": "svg/the-devil.svg"
+      "vector": "svg/the-devil.svg",
+      "symbolism": {
+        "meaning": "Attachment, constraint",
+        "symbols": "Horns, linked chains, inverted pentagram",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-tower",
@@ -154,7 +234,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-tower.svg",
-      "vector": "svg/the-tower.svg"
+      "vector": "svg/the-tower.svg",
+      "symbolism": {
+        "meaning": "Disruption, revelation",
+        "symbols": "Lightning striking a fractured tower",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-star",
@@ -163,7 +248,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-star.svg",
-      "vector": "svg/the-star.svg"
+      "vector": "svg/the-star.svg",
+      "symbolism": {
+        "meaning": "Hope, renewal",
+        "symbols": "Guiding star, two streams, celestial motion",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-moon",
@@ -172,7 +262,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-moon.svg",
-      "vector": "svg/the-moon.svg"
+      "vector": "svg/the-moon.svg",
+      "symbolism": {
+        "meaning": "Uncertainty, intuition",
+        "symbols": "Crescent, two towers, winding path",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-sun",
@@ -181,7 +276,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-sun.svg",
-      "vector": "svg/the-sun.svg"
+      "vector": "svg/the-sun.svg",
+      "symbolism": {
+        "meaning": "Clarity, vitality",
+        "symbols": "Radiant sun, integrated galaxy",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "judgement",
@@ -190,7 +290,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/judgement.svg",
-      "vector": "svg/judgement.svg"
+      "vector": "svg/judgement.svg",
+      "symbolism": {
+        "meaning": "Awakening, calling",
+        "symbols": "Trumpet, rising stars",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "the-world",
@@ -199,7 +304,12 @@
       "rank": null,
       "suit": null,
       "image": "svg/the-world.svg",
-      "vector": "svg/the-world.svg"
+      "vector": "svg/the-world.svg",
+      "symbolism": {
+        "meaning": "Completion, wholeness",
+        "symbols": "Enclosing wreath, galaxy, four stars",
+        "suitSymbolCount": null
+      }
     },
     {
       "id": "ace-of-wands",
@@ -208,7 +318,12 @@
       "rank": "Ace",
       "suit": "Wands",
       "image": "svg/ace-of-wands.svg",
-      "vector": "svg/ace-of-wands.svg"
+      "vector": "svg/ace-of-wands.svg",
+      "symbolism": {
+        "meaning": "Inspiration",
+        "symbols": "Single sprouting wand beneath a spark",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "two-of-wands",
@@ -217,7 +332,12 @@
       "rank": "Two",
       "suit": "Wands",
       "image": "svg/two-of-wands.svg",
-      "vector": "svg/two-of-wands.svg"
+      "vector": "svg/two-of-wands.svg",
+      "symbolism": {
+        "meaning": "Planning",
+        "symbols": "Two upright wands framing a distant world",
+        "suitSymbolCount": 2
+      }
     },
     {
       "id": "three-of-wands",
@@ -226,7 +346,12 @@
       "rank": "Three",
       "suit": "Wands",
       "image": "svg/three-of-wands.svg",
-      "vector": "svg/three-of-wands.svg"
+      "vector": "svg/three-of-wands.svg",
+      "symbolism": {
+        "meaning": "Expansion",
+        "symbols": "Three wands looking toward a horizon",
+        "suitSymbolCount": 3
+      }
     },
     {
       "id": "four-of-wands",
@@ -235,7 +360,12 @@
       "rank": "Four",
       "suit": "Wands",
       "image": "svg/four-of-wands.svg",
-      "vector": "svg/four-of-wands.svg"
+      "vector": "svg/four-of-wands.svg",
+      "symbolism": {
+        "meaning": "Celebration",
+        "symbols": "Four pillars supporting a garland",
+        "suitSymbolCount": 4
+      }
     },
     {
       "id": "five-of-wands",
@@ -244,7 +374,12 @@
       "rank": "Five",
       "suit": "Wands",
       "image": "svg/five-of-wands.svg",
-      "vector": "svg/five-of-wands.svg"
+      "vector": "svg/five-of-wands.svg",
+      "symbolism": {
+        "meaning": "Competition",
+        "symbols": "Five opposing, angled wands",
+        "suitSymbolCount": 5
+      }
     },
     {
       "id": "six-of-wands",
@@ -253,7 +388,12 @@
       "rank": "Six",
       "suit": "Wands",
       "image": "svg/six-of-wands.svg",
-      "vector": "svg/six-of-wands.svg"
+      "vector": "svg/six-of-wands.svg",
+      "symbolism": {
+        "meaning": "Recognition",
+        "symbols": "One elevated wand with a wreath above five",
+        "suitSymbolCount": 6
+      }
     },
     {
       "id": "seven-of-wands",
@@ -262,7 +402,12 @@
       "rank": "Seven",
       "suit": "Wands",
       "image": "svg/seven-of-wands.svg",
-      "vector": "svg/seven-of-wands.svg"
+      "vector": "svg/seven-of-wands.svg",
+      "symbolism": {
+        "meaning": "Defending a position",
+        "symbols": "One elevated diagonal wand above six",
+        "suitSymbolCount": 7
+      }
     },
     {
       "id": "eight-of-wands",
@@ -271,7 +416,12 @@
       "rank": "Eight",
       "suit": "Wands",
       "image": "svg/eight-of-wands.svg",
-      "vector": "svg/eight-of-wands.svg"
+      "vector": "svg/eight-of-wands.svg",
+      "symbolism": {
+        "meaning": "Momentum",
+        "symbols": "Eight parallel wands in swift diagonal motion",
+        "suitSymbolCount": 8
+      }
     },
     {
       "id": "nine-of-wands",
@@ -280,7 +430,12 @@
       "rank": "Nine",
       "suit": "Wands",
       "image": "svg/nine-of-wands.svg",
-      "vector": "svg/nine-of-wands.svg"
+      "vector": "svg/nine-of-wands.svg",
+      "symbolism": {
+        "meaning": "Resilience",
+        "symbols": "One forward wand before a protective row of eight",
+        "suitSymbolCount": 9
+      }
     },
     {
       "id": "ten-of-wands",
@@ -289,7 +444,12 @@
       "rank": "Ten",
       "suit": "Wands",
       "image": "svg/ten-of-wands.svg",
-      "vector": "svg/ten-of-wands.svg"
+      "vector": "svg/ten-of-wands.svg",
+      "symbolism": {
+        "meaning": "Burden",
+        "symbols": "Ten wands gathered into a heavy descending bundle",
+        "suitSymbolCount": 10
+      }
     },
     {
       "id": "page-of-wands",
@@ -298,7 +458,12 @@
       "rank": "Page",
       "suit": "Wands",
       "image": "svg/page-of-wands.svg",
-      "vector": "svg/page-of-wands.svg"
+      "vector": "svg/page-of-wands.svg",
+      "symbolism": {
+        "meaning": "Curiosity, learning in creativity and action",
+        "symbols": "Sprout: emerging potential; one wands emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "knight-of-wands",
@@ -307,7 +472,12 @@
       "rank": "Knight",
       "suit": "Wands",
       "image": "svg/knight-of-wands.svg",
-      "vector": "svg/knight-of-wands.svg"
+      "vector": "svg/knight-of-wands.svg",
+      "symbolism": {
+        "meaning": "Movement, pursuit in creativity and action",
+        "symbols": "Forward-pointing chevron: pursuit; one wands emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "queen-of-wands",
@@ -316,7 +486,12 @@
       "rank": "Queen",
       "suit": "Wands",
       "image": "svg/queen-of-wands.svg",
-      "vector": "svg/queen-of-wands.svg"
+      "vector": "svg/queen-of-wands.svg",
+      "symbolism": {
+        "meaning": "Inner mastery, receptivity in creativity and action",
+        "symbols": "Crescent within a crown: receptive mastery; one wands emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "king-of-wands",
@@ -325,7 +500,12 @@
       "rank": "King",
       "suit": "Wands",
       "image": "svg/king-of-wands.svg",
-      "vector": "svg/king-of-wands.svg"
+      "vector": "svg/king-of-wands.svg",
+      "symbolism": {
+        "meaning": "Outward mastery, responsibility in creativity and action",
+        "symbols": "Crown above a stable base: directed mastery; one wands emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "ace-of-cups",
@@ -334,7 +514,12 @@
       "rank": "Ace",
       "suit": "Cups",
       "image": "svg/ace-of-cups.svg",
-      "vector": "svg/ace-of-cups.svg"
+      "vector": "svg/ace-of-cups.svg",
+      "symbolism": {
+        "meaning": "Emotional opening",
+        "symbols": "Overflowing cup with water and guiding star",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "two-of-cups",
@@ -343,7 +528,12 @@
       "rank": "Two",
       "suit": "Cups",
       "image": "svg/two-of-cups.svg",
-      "vector": "svg/two-of-cups.svg"
+      "vector": "svg/two-of-cups.svg",
+      "symbolism": {
+        "meaning": "Connection",
+        "symbols": "Two cups facing one another under union symbol",
+        "suitSymbolCount": 2
+      }
     },
     {
       "id": "three-of-cups",
@@ -352,7 +542,12 @@
       "rank": "Three",
       "suit": "Cups",
       "image": "svg/three-of-cups.svg",
-      "vector": "svg/three-of-cups.svg"
+      "vector": "svg/three-of-cups.svg",
+      "symbolism": {
+        "meaning": "Friendship",
+        "symbols": "Three cups in a celebratory triangle",
+        "suitSymbolCount": 3
+      }
     },
     {
       "id": "four-of-cups",
@@ -361,7 +556,12 @@
       "rank": "Four",
       "suit": "Cups",
       "image": "svg/four-of-cups.svg",
-      "vector": "svg/four-of-cups.svg"
+      "vector": "svg/four-of-cups.svg",
+      "symbolism": {
+        "meaning": "Contemplation",
+        "symbols": "Three grounded cups and one separate offering",
+        "suitSymbolCount": 4
+      }
     },
     {
       "id": "five-of-cups",
@@ -370,7 +570,12 @@
       "rank": "Five",
       "suit": "Cups",
       "image": "svg/five-of-cups.svg",
-      "vector": "svg/five-of-cups.svg"
+      "vector": "svg/five-of-cups.svg",
+      "symbolism": {
+        "meaning": "Loss and remaining possibility",
+        "symbols": "Three overturned cups and two upright",
+        "suitSymbolCount": 5
+      }
     },
     {
       "id": "six-of-cups",
@@ -379,7 +584,12 @@
       "rank": "Six",
       "suit": "Cups",
       "image": "svg/six-of-cups.svg",
-      "vector": "svg/six-of-cups.svg"
+      "vector": "svg/six-of-cups.svg",
+      "symbolism": {
+        "meaning": "Memory, kindness",
+        "symbols": "Six cups in paired rows with a flowering sprout",
+        "suitSymbolCount": 6
+      }
     },
     {
       "id": "seven-of-cups",
@@ -388,7 +598,12 @@
       "rank": "Seven",
       "suit": "Cups",
       "image": "svg/seven-of-cups.svg",
-      "vector": "svg/seven-of-cups.svg"
+      "vector": "svg/seven-of-cups.svg",
+      "symbolism": {
+        "meaning": "Choices, imagination",
+        "symbols": "Seven cups on a cloudlike arc",
+        "suitSymbolCount": 7
+      }
     },
     {
       "id": "eight-of-cups",
@@ -397,7 +612,12 @@
       "rank": "Eight",
       "suit": "Cups",
       "image": "svg/eight-of-cups.svg",
-      "vector": "svg/eight-of-cups.svg"
+      "vector": "svg/eight-of-cups.svg",
+      "symbolism": {
+        "meaning": "Departure",
+        "symbols": "Eight cups left below a path toward the moon",
+        "suitSymbolCount": 8
+      }
     },
     {
       "id": "nine-of-cups",
@@ -406,7 +626,12 @@
       "rank": "Nine",
       "suit": "Cups",
       "image": "svg/nine-of-cups.svg",
-      "vector": "svg/nine-of-cups.svg"
+      "vector": "svg/nine-of-cups.svg",
+      "symbolism": {
+        "meaning": "Contentment",
+        "symbols": "Nine cups in a balanced display",
+        "suitSymbolCount": 9
+      }
     },
     {
       "id": "ten-of-cups",
@@ -415,7 +640,12 @@
       "rank": "Ten",
       "suit": "Cups",
       "image": "svg/ten-of-cups.svg",
-      "vector": "svg/ten-of-cups.svg"
+      "vector": "svg/ten-of-cups.svg",
+      "symbolism": {
+        "meaning": "Emotional harmony",
+        "symbols": "Ten cups in two arcs beneath a rainbow",
+        "suitSymbolCount": 10
+      }
     },
     {
       "id": "page-of-cups",
@@ -424,7 +654,12 @@
       "rank": "Page",
       "suit": "Cups",
       "image": "svg/page-of-cups.svg",
-      "vector": "svg/page-of-cups.svg"
+      "vector": "svg/page-of-cups.svg",
+      "symbolism": {
+        "meaning": "Curiosity, learning in emotion and relationships",
+        "symbols": "Sprout: emerging potential; one cups emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "knight-of-cups",
@@ -433,7 +668,12 @@
       "rank": "Knight",
       "suit": "Cups",
       "image": "svg/knight-of-cups.svg",
-      "vector": "svg/knight-of-cups.svg"
+      "vector": "svg/knight-of-cups.svg",
+      "symbolism": {
+        "meaning": "Movement, pursuit in emotion and relationships",
+        "symbols": "Forward-pointing chevron: pursuit; one cups emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "queen-of-cups",
@@ -442,7 +682,12 @@
       "rank": "Queen",
       "suit": "Cups",
       "image": "svg/queen-of-cups.svg",
-      "vector": "svg/queen-of-cups.svg"
+      "vector": "svg/queen-of-cups.svg",
+      "symbolism": {
+        "meaning": "Inner mastery, receptivity in emotion and relationships",
+        "symbols": "Crescent within a crown: receptive mastery; one cups emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "king-of-cups",
@@ -451,7 +696,12 @@
       "rank": "King",
       "suit": "Cups",
       "image": "svg/king-of-cups.svg",
-      "vector": "svg/king-of-cups.svg"
+      "vector": "svg/king-of-cups.svg",
+      "symbolism": {
+        "meaning": "Outward mastery, responsibility in emotion and relationships",
+        "symbols": "Crown above a stable base: directed mastery; one cups emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "ace-of-swords",
@@ -460,7 +710,12 @@
       "rank": "Ace",
       "suit": "Swords",
       "image": "svg/ace-of-swords.svg",
-      "vector": "svg/ace-of-swords.svg"
+      "vector": "svg/ace-of-swords.svg",
+      "symbolism": {
+        "meaning": "Truth, clarity",
+        "symbols": "Single upright sword crowned by a star",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "two-of-swords",
@@ -469,7 +724,12 @@
       "rank": "Two",
       "suit": "Swords",
       "image": "svg/two-of-swords.svg",
-      "vector": "svg/two-of-swords.svg"
+      "vector": "svg/two-of-swords.svg",
+      "symbolism": {
+        "meaning": "Stalemate, choice",
+        "symbols": "Two crossed swords beneath a crescent",
+        "suitSymbolCount": 2
+      }
     },
     {
       "id": "three-of-swords",
@@ -478,7 +738,12 @@
       "rank": "Three",
       "suit": "Swords",
       "image": "svg/three-of-swords.svg",
-      "vector": "svg/three-of-swords.svg"
+      "vector": "svg/three-of-swords.svg",
+      "symbolism": {
+        "meaning": "Heartbreak",
+        "symbols": "Three swords piercing a heart",
+        "suitSymbolCount": 3
+      }
     },
     {
       "id": "four-of-swords",
@@ -487,7 +752,12 @@
       "rank": "Four",
       "suit": "Swords",
       "image": "svg/four-of-swords.svg",
-      "vector": "svg/four-of-swords.svg"
+      "vector": "svg/four-of-swords.svg",
+      "symbolism": {
+        "meaning": "Rest",
+        "symbols": "Three suspended swords and one resting horizontally",
+        "suitSymbolCount": 4
+      }
     },
     {
       "id": "five-of-swords",
@@ -496,7 +766,12 @@
       "rank": "Five",
       "suit": "Swords",
       "image": "svg/five-of-swords.svg",
-      "vector": "svg/five-of-swords.svg"
+      "vector": "svg/five-of-swords.svg",
+      "symbolism": {
+        "meaning": "Conflict, hollow victory",
+        "symbols": "Three upright swords opposed by two fallen",
+        "suitSymbolCount": 5
+      }
     },
     {
       "id": "six-of-swords",
@@ -505,7 +780,12 @@
       "rank": "Six",
       "suit": "Swords",
       "image": "svg/six-of-swords.svg",
-      "vector": "svg/six-of-swords.svg"
+      "vector": "svg/six-of-swords.svg",
+      "symbolism": {
+        "meaning": "Transition",
+        "symbols": "Six swords aboard a boat across water",
+        "suitSymbolCount": 6
+      }
     },
     {
       "id": "seven-of-swords",
@@ -514,7 +794,12 @@
       "rank": "Seven",
       "suit": "Swords",
       "image": "svg/seven-of-swords.svg",
-      "vector": "svg/seven-of-swords.svg"
+      "vector": "svg/seven-of-swords.svg",
+      "symbolism": {
+        "meaning": "Strategy, concealment",
+        "symbols": "Five carried swords apart from two standing",
+        "suitSymbolCount": 7
+      }
     },
     {
       "id": "eight-of-swords",
@@ -523,7 +808,12 @@
       "rank": "Eight",
       "suit": "Swords",
       "image": "svg/eight-of-swords.svg",
-      "vector": "svg/eight-of-swords.svg"
+      "vector": "svg/eight-of-swords.svg",
+      "symbolism": {
+        "meaning": "Restriction",
+        "symbols": "Eight swords enclosing an empty centre",
+        "suitSymbolCount": 8
+      }
     },
     {
       "id": "nine-of-swords",
@@ -532,7 +822,12 @@
       "rank": "Nine",
       "suit": "Swords",
       "image": "svg/nine-of-swords.svg",
-      "vector": "svg/nine-of-swords.svg"
+      "vector": "svg/nine-of-swords.svg",
+      "symbolism": {
+        "meaning": "Anxiety",
+        "symbols": "Nine swords hanging over a crescent",
+        "suitSymbolCount": 9
+      }
     },
     {
       "id": "ten-of-swords",
@@ -541,7 +836,12 @@
       "rank": "Ten",
       "suit": "Swords",
       "image": "svg/ten-of-swords.svg",
-      "vector": "svg/ten-of-swords.svg"
+      "vector": "svg/ten-of-swords.svg",
+      "symbolism": {
+        "meaning": "Ending, exhaustion",
+        "symbols": "Ten descending swords above a dawn horizon",
+        "suitSymbolCount": 10
+      }
     },
     {
       "id": "page-of-swords",
@@ -550,7 +850,12 @@
       "rank": "Page",
       "suit": "Swords",
       "image": "svg/page-of-swords.svg",
-      "vector": "svg/page-of-swords.svg"
+      "vector": "svg/page-of-swords.svg",
+      "symbolism": {
+        "meaning": "Curiosity, learning in thought and truth",
+        "symbols": "Sprout: emerging potential; one swords emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "knight-of-swords",
@@ -559,7 +864,12 @@
       "rank": "Knight",
       "suit": "Swords",
       "image": "svg/knight-of-swords.svg",
-      "vector": "svg/knight-of-swords.svg"
+      "vector": "svg/knight-of-swords.svg",
+      "symbolism": {
+        "meaning": "Movement, pursuit in thought and truth",
+        "symbols": "Forward-pointing chevron: pursuit; one swords emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "queen-of-swords",
@@ -568,7 +878,12 @@
       "rank": "Queen",
       "suit": "Swords",
       "image": "svg/queen-of-swords.svg",
-      "vector": "svg/queen-of-swords.svg"
+      "vector": "svg/queen-of-swords.svg",
+      "symbolism": {
+        "meaning": "Inner mastery, receptivity in thought and truth",
+        "symbols": "Crescent within a crown: receptive mastery; one swords emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "king-of-swords",
@@ -577,7 +892,12 @@
       "rank": "King",
       "suit": "Swords",
       "image": "svg/king-of-swords.svg",
-      "vector": "svg/king-of-swords.svg"
+      "vector": "svg/king-of-swords.svg",
+      "symbolism": {
+        "meaning": "Outward mastery, responsibility in thought and truth",
+        "symbols": "Crown above a stable base: directed mastery; one swords emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "ace-of-pentacles",
@@ -586,7 +906,12 @@
       "rank": "Ace",
       "suit": "Pentacles",
       "image": "svg/ace-of-pentacles.svg",
-      "vector": "svg/ace-of-pentacles.svg"
+      "vector": "svg/ace-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Opportunity",
+        "symbols": "Single pentacle above a garden gate",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "two-of-pentacles",
@@ -595,7 +920,12 @@
       "rank": "Two",
       "suit": "Pentacles",
       "image": "svg/two-of-pentacles.svg",
-      "vector": "svg/two-of-pentacles.svg"
+      "vector": "svg/two-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Adaptability",
+        "symbols": "Two pentacles linked by an infinity",
+        "suitSymbolCount": 2
+      }
     },
     {
       "id": "three-of-pentacles",
@@ -604,7 +934,12 @@
       "rank": "Three",
       "suit": "Pentacles",
       "image": "svg/three-of-pentacles.svg",
-      "vector": "svg/three-of-pentacles.svg"
+      "vector": "svg/three-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Collaboration",
+        "symbols": "Three pentacles in an architectural arch",
+        "suitSymbolCount": 3
+      }
     },
     {
       "id": "four-of-pentacles",
@@ -613,7 +948,12 @@
       "rank": "Four",
       "suit": "Pentacles",
       "image": "svg/four-of-pentacles.svg",
-      "vector": "svg/four-of-pentacles.svg"
+      "vector": "svg/four-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Security, holding on",
+        "symbols": "Four pentacles framing a closed square",
+        "suitSymbolCount": 4
+      }
     },
     {
       "id": "five-of-pentacles",
@@ -622,7 +962,12 @@
       "rank": "Five",
       "suit": "Pentacles",
       "image": "svg/five-of-pentacles.svg",
-      "vector": "svg/five-of-pentacles.svg"
+      "vector": "svg/five-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Hardship, support",
+        "symbols": "Five pentacles in a lit window",
+        "suitSymbolCount": 5
+      }
     },
     {
       "id": "six-of-pentacles",
@@ -631,7 +976,12 @@
       "rank": "Six",
       "suit": "Pentacles",
       "image": "svg/six-of-pentacles.svg",
-      "vector": "svg/six-of-pentacles.svg"
+      "vector": "svg/six-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Generosity, reciprocity",
+        "symbols": "Six pentacles distributed on either side of scales",
+        "suitSymbolCount": 6
+      }
     },
     {
       "id": "seven-of-pentacles",
@@ -640,7 +990,12 @@
       "rank": "Seven",
       "suit": "Pentacles",
       "image": "svg/seven-of-pentacles.svg",
-      "vector": "svg/seven-of-pentacles.svg"
+      "vector": "svg/seven-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Patience, cultivation",
+        "symbols": "Seven pentacles along a growing branch",
+        "suitSymbolCount": 7
+      }
     },
     {
       "id": "eight-of-pentacles",
@@ -649,7 +1004,12 @@
       "rank": "Eight",
       "suit": "Pentacles",
       "image": "svg/eight-of-pentacles.svg",
-      "vector": "svg/eight-of-pentacles.svg"
+      "vector": "svg/eight-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Craft, practice",
+        "symbols": "Eight pentacles in a measured work grid",
+        "suitSymbolCount": 8
+      }
     },
     {
       "id": "nine-of-pentacles",
@@ -658,7 +1018,12 @@
       "rank": "Nine",
       "suit": "Pentacles",
       "image": "svg/nine-of-pentacles.svg",
-      "vector": "svg/nine-of-pentacles.svg"
+      "vector": "svg/nine-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Independence, abundance",
+        "symbols": "Nine pentacles in a cultivated enclosure",
+        "suitSymbolCount": 9
+      }
     },
     {
       "id": "ten-of-pentacles",
@@ -667,7 +1032,12 @@
       "rank": "Ten",
       "suit": "Pentacles",
       "image": "svg/ten-of-pentacles.svg",
-      "vector": "svg/ten-of-pentacles.svg"
+      "vector": "svg/ten-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Legacy, continuity",
+        "symbols": "Ten pentacles in a branching constellation",
+        "suitSymbolCount": 10
+      }
     },
     {
       "id": "page-of-pentacles",
@@ -676,7 +1046,12 @@
       "rank": "Page",
       "suit": "Pentacles",
       "image": "svg/page-of-pentacles.svg",
-      "vector": "svg/page-of-pentacles.svg"
+      "vector": "svg/page-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Curiosity, learning in resources and material life",
+        "symbols": "Sprout: emerging potential; one pentacles emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "knight-of-pentacles",
@@ -685,7 +1060,12 @@
       "rank": "Knight",
       "suit": "Pentacles",
       "image": "svg/knight-of-pentacles.svg",
-      "vector": "svg/knight-of-pentacles.svg"
+      "vector": "svg/knight-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Movement, pursuit in resources and material life",
+        "symbols": "Forward-pointing chevron: pursuit; one pentacles emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "queen-of-pentacles",
@@ -694,7 +1074,12 @@
       "rank": "Queen",
       "suit": "Pentacles",
       "image": "svg/queen-of-pentacles.svg",
-      "vector": "svg/queen-of-pentacles.svg"
+      "vector": "svg/queen-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Inner mastery, receptivity in resources and material life",
+        "symbols": "Crescent within a crown: receptive mastery; one pentacles emblem",
+        "suitSymbolCount": 1
+      }
     },
     {
       "id": "king-of-pentacles",
@@ -703,7 +1088,25 @@
       "rank": "King",
       "suit": "Pentacles",
       "image": "svg/king-of-pentacles.svg",
-      "vector": "svg/king-of-pentacles.svg"
+      "vector": "svg/king-of-pentacles.svg",
+      "symbolism": {
+        "meaning": "Outward mastery, responsibility in resources and material life",
+        "symbols": "Crown above a stable base: directed mastery; one pentacles emblem",
+        "suitSymbolCount": 1
+      }
     }
-  ]
+  ],
+  "symbolicVocabulary": {
+    "spiral": "Evolution, renewal and transformation",
+    "orbit": "Cycles and recurring patterns",
+    "star": "Hope and guidance",
+    "crescent": "Intuition or uncertainty",
+    "sun": "Awareness and vitality",
+    "horizon": "Possibility and transition",
+    "intersectingCircles": "Union",
+    "wands": "Creativity and action",
+    "cups": "Emotion and connection",
+    "swords": "Thought and truth",
+    "pentacles": "Material life and resources"
+  }
 }

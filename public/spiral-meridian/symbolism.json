@@ -1,0 +1,564 @@
+{
+  "approach": "Interpretive minimalist adaptations of conventional Rider–Waite–Smith motifs, not exact reproductions. Decorative corner stars are framing ornaments.",
+  "vocabulary": {
+    "spiral": "Evolution, renewal and transformation",
+    "orbit": "Cycles and recurring patterns",
+    "star": "Hope and guidance",
+    "crescent": "Intuition or uncertainty",
+    "sun": "Awareness and vitality",
+    "horizon": "Possibility and transition",
+    "intersectingCircles": "Union",
+    "wands": "Creativity and action",
+    "cups": "Emotion and connection",
+    "swords": "Thought and truth",
+    "pentacles": "Material life and resources"
+  },
+  "cards": [
+    {
+      "id": "the-fool",
+      "name": "The Fool",
+      "meaning": "Beginnings, openness",
+      "symbols": "Cliff, traveler, guiding star",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-magician",
+      "name": "The Magician",
+      "meaning": "Agency, manifestation",
+      "symbols": "Infinity, four suit implements, table",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-high-priestess",
+      "name": "The High Priestess",
+      "meaning": "Intuition, mystery",
+      "symbols": "Two pillars, crescent, veil",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-empress",
+      "name": "The Empress",
+      "meaning": "Nurture, abundance",
+      "symbols": "Growing plants, crown, flowing water",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-emperor",
+      "name": "The Emperor",
+      "meaning": "Authority, structure",
+      "symbols": "Crown, throne, square",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-hierophant",
+      "name": "The Hierophant",
+      "meaning": "Tradition, guidance",
+      "symbols": "Arch, crossed keys, spiritual authority",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-lovers",
+      "name": "The Lovers",
+      "meaning": "Union, values, choice",
+      "symbols": "Two intersecting circles beneath a star",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-chariot",
+      "name": "The Chariot",
+      "meaning": "Direction, willpower",
+      "symbols": "Chariot, opposing forces, guiding star",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "strength",
+      "name": "Strength",
+      "meaning": "Courage, compassion",
+      "symbols": "Lion face, infinity",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-hermit",
+      "name": "The Hermit",
+      "meaning": "Solitude, inner guidance",
+      "symbols": "Lantern with star",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "wheel-of-fortune",
+      "name": "Wheel of Fortune",
+      "meaning": "Cycles, change",
+      "symbols": "Wheel with spiral motion",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "meaning": "Fairness, accountability",
+      "symbols": "Balanced scales and upright sword",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-hanged-man",
+      "name": "The Hanged Man",
+      "meaning": "Surrender, new perspective",
+      "symbols": "Suspended inverted figure and halo",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "death",
+      "name": "Death",
+      "meaning": "Transformation, endings",
+      "symbols": "Fading moon, new sprout, spiral of renewal",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "temperance",
+      "name": "Temperance",
+      "meaning": "Balance, integration",
+      "symbols": "Two vessels joined by flowing water",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-devil",
+      "name": "The Devil",
+      "meaning": "Attachment, constraint",
+      "symbols": "Horns, linked chains, inverted pentagram",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-tower",
+      "name": "The Tower",
+      "meaning": "Disruption, revelation",
+      "symbols": "Lightning striking a fractured tower",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-star",
+      "name": "The Star",
+      "meaning": "Hope, renewal",
+      "symbols": "Guiding star, two streams, celestial motion",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-moon",
+      "name": "The Moon",
+      "meaning": "Uncertainty, intuition",
+      "symbols": "Crescent, two towers, winding path",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-sun",
+      "name": "The Sun",
+      "meaning": "Clarity, vitality",
+      "symbols": "Radiant sun, integrated galaxy",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "judgement",
+      "name": "Judgement",
+      "meaning": "Awakening, calling",
+      "symbols": "Trumpet, rising stars",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "the-world",
+      "name": "The World",
+      "meaning": "Completion, wholeness",
+      "symbols": "Enclosing wreath, galaxy, four stars",
+      "suitSymbolCount": null
+    },
+    {
+      "id": "ace-of-wands",
+      "name": "Ace of Wands",
+      "meaning": "Inspiration",
+      "symbols": "Single sprouting wand beneath a spark",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "two-of-wands",
+      "name": "Two of Wands",
+      "meaning": "Planning",
+      "symbols": "Two upright wands framing a distant world",
+      "suitSymbolCount": 2
+    },
+    {
+      "id": "three-of-wands",
+      "name": "Three of Wands",
+      "meaning": "Expansion",
+      "symbols": "Three wands looking toward a horizon",
+      "suitSymbolCount": 3
+    },
+    {
+      "id": "four-of-wands",
+      "name": "Four of Wands",
+      "meaning": "Celebration",
+      "symbols": "Four pillars supporting a garland",
+      "suitSymbolCount": 4
+    },
+    {
+      "id": "five-of-wands",
+      "name": "Five of Wands",
+      "meaning": "Competition",
+      "symbols": "Five opposing, angled wands",
+      "suitSymbolCount": 5
+    },
+    {
+      "id": "six-of-wands",
+      "name": "Six of Wands",
+      "meaning": "Recognition",
+      "symbols": "One elevated wand with a wreath above five",
+      "suitSymbolCount": 6
+    },
+    {
+      "id": "seven-of-wands",
+      "name": "Seven of Wands",
+      "meaning": "Defending a position",
+      "symbols": "One elevated diagonal wand above six",
+      "suitSymbolCount": 7
+    },
+    {
+      "id": "eight-of-wands",
+      "name": "Eight of Wands",
+      "meaning": "Momentum",
+      "symbols": "Eight parallel wands in swift diagonal motion",
+      "suitSymbolCount": 8
+    },
+    {
+      "id": "nine-of-wands",
+      "name": "Nine of Wands",
+      "meaning": "Resilience",
+      "symbols": "One forward wand before a protective row of eight",
+      "suitSymbolCount": 9
+    },
+    {
+      "id": "ten-of-wands",
+      "name": "Ten of Wands",
+      "meaning": "Burden",
+      "symbols": "Ten wands gathered into a heavy descending bundle",
+      "suitSymbolCount": 10
+    },
+    {
+      "id": "page-of-wands",
+      "name": "Page of Wands",
+      "meaning": "Curiosity, learning in creativity and action",
+      "symbols": "Sprout: emerging potential; one wands emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "knight-of-wands",
+      "name": "Knight of Wands",
+      "meaning": "Movement, pursuit in creativity and action",
+      "symbols": "Forward-pointing chevron: pursuit; one wands emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "queen-of-wands",
+      "name": "Queen of Wands",
+      "meaning": "Inner mastery, receptivity in creativity and action",
+      "symbols": "Crescent within a crown: receptive mastery; one wands emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "king-of-wands",
+      "name": "King of Wands",
+      "meaning": "Outward mastery, responsibility in creativity and action",
+      "symbols": "Crown above a stable base: directed mastery; one wands emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "ace-of-cups",
+      "name": "Ace of Cups",
+      "meaning": "Emotional opening",
+      "symbols": "Overflowing cup with water and guiding star",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "two-of-cups",
+      "name": "Two of Cups",
+      "meaning": "Connection",
+      "symbols": "Two cups facing one another under union symbol",
+      "suitSymbolCount": 2
+    },
+    {
+      "id": "three-of-cups",
+      "name": "Three of Cups",
+      "meaning": "Friendship",
+      "symbols": "Three cups in a celebratory triangle",
+      "suitSymbolCount": 3
+    },
+    {
+      "id": "four-of-cups",
+      "name": "Four of Cups",
+      "meaning": "Contemplation",
+      "symbols": "Three grounded cups and one separate offering",
+      "suitSymbolCount": 4
+    },
+    {
+      "id": "five-of-cups",
+      "name": "Five of Cups",
+      "meaning": "Loss and remaining possibility",
+      "symbols": "Three overturned cups and two upright",
+      "suitSymbolCount": 5
+    },
+    {
+      "id": "six-of-cups",
+      "name": "Six of Cups",
+      "meaning": "Memory, kindness",
+      "symbols": "Six cups in paired rows with a flowering sprout",
+      "suitSymbolCount": 6
+    },
+    {
+      "id": "seven-of-cups",
+      "name": "Seven of Cups",
+      "meaning": "Choices, imagination",
+      "symbols": "Seven cups on a cloudlike arc",
+      "suitSymbolCount": 7
+    },
+    {
+      "id": "eight-of-cups",
+      "name": "Eight of Cups",
+      "meaning": "Departure",
+      "symbols": "Eight cups left below a path toward the moon",
+      "suitSymbolCount": 8
+    },
+    {
+      "id": "nine-of-cups",
+      "name": "Nine of Cups",
+      "meaning": "Contentment",
+      "symbols": "Nine cups in a balanced display",
+      "suitSymbolCount": 9
+    },
+    {
+      "id": "ten-of-cups",
+      "name": "Ten of Cups",
+      "meaning": "Emotional harmony",
+      "symbols": "Ten cups in two arcs beneath a rainbow",
+      "suitSymbolCount": 10
+    },
+    {
+      "id": "page-of-cups",
+      "name": "Page of Cups",
+      "meaning": "Curiosity, learning in emotion and relationships",
+      "symbols": "Sprout: emerging potential; one cups emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "knight-of-cups",
+      "name": "Knight of Cups",
+      "meaning": "Movement, pursuit in emotion and relationships",
+      "symbols": "Forward-pointing chevron: pursuit; one cups emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "queen-of-cups",
+      "name": "Queen of Cups",
+      "meaning": "Inner mastery, receptivity in emotion and relationships",
+      "symbols": "Crescent within a crown: receptive mastery; one cups emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "king-of-cups",
+      "name": "King of Cups",
+      "meaning": "Outward mastery, responsibility in emotion and relationships",
+      "symbols": "Crown above a stable base: directed mastery; one cups emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "ace-of-swords",
+      "name": "Ace of Swords",
+      "meaning": "Truth, clarity",
+      "symbols": "Single upright sword crowned by a star",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "two-of-swords",
+      "name": "Two of Swords",
+      "meaning": "Stalemate, choice",
+      "symbols": "Two crossed swords beneath a crescent",
+      "suitSymbolCount": 2
+    },
+    {
+      "id": "three-of-swords",
+      "name": "Three of Swords",
+      "meaning": "Heartbreak",
+      "symbols": "Three swords piercing a heart",
+      "suitSymbolCount": 3
+    },
+    {
+      "id": "four-of-swords",
+      "name": "Four of Swords",
+      "meaning": "Rest",
+      "symbols": "Three suspended swords and one resting horizontally",
+      "suitSymbolCount": 4
+    },
+    {
+      "id": "five-of-swords",
+      "name": "Five of Swords",
+      "meaning": "Conflict, hollow victory",
+      "symbols": "Three upright swords opposed by two fallen",
+      "suitSymbolCount": 5
+    },
+    {
+      "id": "six-of-swords",
+      "name": "Six of Swords",
+      "meaning": "Transition",
+      "symbols": "Six swords aboard a boat across water",
+      "suitSymbolCount": 6
+    },
+    {
+      "id": "seven-of-swords",
+      "name": "Seven of Swords",
+      "meaning": "Strategy, concealment",
+      "symbols": "Five carried swords apart from two standing",
+      "suitSymbolCount": 7
+    },
+    {
+      "id": "eight-of-swords",
+      "name": "Eight of Swords",
+      "meaning": "Restriction",
+      "symbols": "Eight swords enclosing an empty centre",
+      "suitSymbolCount": 8
+    },
+    {
+      "id": "nine-of-swords",
+      "name": "Nine of Swords",
+      "meaning": "Anxiety",
+      "symbols": "Nine swords hanging over a crescent",
+      "suitSymbolCount": 9
+    },
+    {
+      "id": "ten-of-swords",
+      "name": "Ten of Swords",
+      "meaning": "Ending, exhaustion",
+      "symbols": "Ten descending swords above a dawn horizon",
+      "suitSymbolCount": 10
+    },
+    {
+      "id": "page-of-swords",
+      "name": "Page of Swords",
+      "meaning": "Curiosity, learning in thought and truth",
+      "symbols": "Sprout: emerging potential; one swords emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "knight-of-swords",
+      "name": "Knight of Swords",
+      "meaning": "Movement, pursuit in thought and truth",
+      "symbols": "Forward-pointing chevron: pursuit; one swords emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "queen-of-swords",
+      "name": "Queen of Swords",
+      "meaning": "Inner mastery, receptivity in thought and truth",
+      "symbols": "Crescent within a crown: receptive mastery; one swords emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "king-of-swords",
+      "name": "King of Swords",
+      "meaning": "Outward mastery, responsibility in thought and truth",
+      "symbols": "Crown above a stable base: directed mastery; one swords emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "ace-of-pentacles",
+      "name": "Ace of Pentacles",
+      "meaning": "Opportunity",
+      "symbols": "Single pentacle above a garden gate",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "two-of-pentacles",
+      "name": "Two of Pentacles",
+      "meaning": "Adaptability",
+      "symbols": "Two pentacles linked by an infinity",
+      "suitSymbolCount": 2
+    },
+    {
+      "id": "three-of-pentacles",
+      "name": "Three of Pentacles",
+      "meaning": "Collaboration",
+      "symbols": "Three pentacles in an architectural arch",
+      "suitSymbolCount": 3
+    },
+    {
+      "id": "four-of-pentacles",
+      "name": "Four of Pentacles",
+      "meaning": "Security, holding on",
+      "symbols": "Four pentacles framing a closed square",
+      "suitSymbolCount": 4
+    },
+    {
+      "id": "five-of-pentacles",
+      "name": "Five of Pentacles",
+      "meaning": "Hardship, support",
+      "symbols": "Five pentacles in a lit window",
+      "suitSymbolCount": 5
+    },
+    {
+      "id": "six-of-pentacles",
+      "name": "Six of Pentacles",
+      "meaning": "Generosity, reciprocity",
+      "symbols": "Six pentacles distributed on either side of scales",
+      "suitSymbolCount": 6
+    },
+    {
+      "id": "seven-of-pentacles",
+      "name": "Seven of Pentacles",
+      "meaning": "Patience, cultivation",
+      "symbols": "Seven pentacles along a growing branch",
+      "suitSymbolCount": 7
+    },
+    {
+      "id": "eight-of-pentacles",
+      "name": "Eight of Pentacles",
+      "meaning": "Craft, practice",
+      "symbols": "Eight pentacles in a measured work grid",
+      "suitSymbolCount": 8
+    },
+    {
+      "id": "nine-of-pentacles",
+      "name": "Nine of Pentacles",
+      "meaning": "Independence, abundance",
+      "symbols": "Nine pentacles in a cultivated enclosure",
+      "suitSymbolCount": 9
+    },
+    {
+      "id": "ten-of-pentacles",
+      "name": "Ten of Pentacles",
+      "meaning": "Legacy, continuity",
+      "symbols": "Ten pentacles in a branching constellation",
+      "suitSymbolCount": 10
+    },
+    {
+      "id": "page-of-pentacles",
+      "name": "Page of Pentacles",
+      "meaning": "Curiosity, learning in resources and material life",
+      "symbols": "Sprout: emerging potential; one pentacles emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "knight-of-pentacles",
+      "name": "Knight of Pentacles",
+      "meaning": "Movement, pursuit in resources and material life",
+      "symbols": "Forward-pointing chevron: pursuit; one pentacles emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "queen-of-pentacles",
+      "name": "Queen of Pentacles",
+      "meaning": "Inner mastery, receptivity in resources and material life",
+      "symbols": "Crescent within a crown: receptive mastery; one pentacles emblem",
+      "suitSymbolCount": 1
+    },
+    {
+      "id": "king-of-pentacles",
+      "name": "King of Pentacles",
+      "meaning": "Outward mastery, responsibility in resources and material life",
+      "symbols": "Crown above a stable base: directed mastery; one pentacles emblem",
+      "suitSymbolCount": 1
+    }
+  ]
+}
