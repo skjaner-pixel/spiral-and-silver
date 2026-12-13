@@ -1,0 +1,709 @@
+{
+  "name": "The Spiral Meridian",
+  "style": "Minimalist astral geometry and spiral galaxies",
+  "card_back": "svg/card-back.svg",
+  "cards": [
+    {
+      "id": "the-fool",
+      "name": "The Fool",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-fool.svg",
+      "vector": "svg/the-fool.svg"
+    },
+    {
+      "id": "the-magician",
+      "name": "The Magician",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-magician.svg",
+      "vector": "svg/the-magician.svg"
+    },
+    {
+      "id": "the-high-priestess",
+      "name": "The High Priestess",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-high-priestess.svg",
+      "vector": "svg/the-high-priestess.svg"
+    },
+    {
+      "id": "the-empress",
+      "name": "The Empress",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-empress.svg",
+      "vector": "svg/the-empress.svg"
+    },
+    {
+      "id": "the-emperor",
+      "name": "The Emperor",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-emperor.svg",
+      "vector": "svg/the-emperor.svg"
+    },
+    {
+      "id": "the-hierophant",
+      "name": "The Hierophant",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-hierophant.svg",
+      "vector": "svg/the-hierophant.svg"
+    },
+    {
+      "id": "the-lovers",
+      "name": "The Lovers",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-lovers.svg",
+      "vector": "svg/the-lovers.svg"
+    },
+    {
+      "id": "the-chariot",
+      "name": "The Chariot",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-chariot.svg",
+      "vector": "svg/the-chariot.svg"
+    },
+    {
+      "id": "strength",
+      "name": "Strength",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/strength.svg",
+      "vector": "svg/strength.svg"
+    },
+    {
+      "id": "the-hermit",
+      "name": "The Hermit",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-hermit.svg",
+      "vector": "svg/the-hermit.svg"
+    },
+    {
+      "id": "wheel-of-fortune",
+      "name": "Wheel of Fortune",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/wheel-of-fortune.svg",
+      "vector": "svg/wheel-of-fortune.svg"
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/justice.svg",
+      "vector": "svg/justice.svg"
+    },
+    {
+      "id": "the-hanged-man",
+      "name": "The Hanged Man",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-hanged-man.svg",
+      "vector": "svg/the-hanged-man.svg"
+    },
+    {
+      "id": "death",
+      "name": "Death",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/death.svg",
+      "vector": "svg/death.svg"
+    },
+    {
+      "id": "temperance",
+      "name": "Temperance",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/temperance.svg",
+      "vector": "svg/temperance.svg"
+    },
+    {
+      "id": "the-devil",
+      "name": "The Devil",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-devil.svg",
+      "vector": "svg/the-devil.svg"
+    },
+    {
+      "id": "the-tower",
+      "name": "The Tower",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-tower.svg",
+      "vector": "svg/the-tower.svg"
+    },
+    {
+      "id": "the-star",
+      "name": "The Star",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-star.svg",
+      "vector": "svg/the-star.svg"
+    },
+    {
+      "id": "the-moon",
+      "name": "The Moon",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-moon.svg",
+      "vector": "svg/the-moon.svg"
+    },
+    {
+      "id": "the-sun",
+      "name": "The Sun",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-sun.svg",
+      "vector": "svg/the-sun.svg"
+    },
+    {
+      "id": "judgement",
+      "name": "Judgement",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/judgement.svg",
+      "vector": "svg/judgement.svg"
+    },
+    {
+      "id": "the-world",
+      "name": "The World",
+      "arcana": "Major Arcana",
+      "rank": null,
+      "suit": null,
+      "image": "svg/the-world.svg",
+      "vector": "svg/the-world.svg"
+    },
+    {
+      "id": "ace-of-wands",
+      "name": "Ace of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Ace",
+      "suit": "Wands",
+      "image": "svg/ace-of-wands.svg",
+      "vector": "svg/ace-of-wands.svg"
+    },
+    {
+      "id": "two-of-wands",
+      "name": "Two of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Two",
+      "suit": "Wands",
+      "image": "svg/two-of-wands.svg",
+      "vector": "svg/two-of-wands.svg"
+    },
+    {
+      "id": "three-of-wands",
+      "name": "Three of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Three",
+      "suit": "Wands",
+      "image": "svg/three-of-wands.svg",
+      "vector": "svg/three-of-wands.svg"
+    },
+    {
+      "id": "four-of-wands",
+      "name": "Four of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Four",
+      "suit": "Wands",
+      "image": "svg/four-of-wands.svg",
+      "vector": "svg/four-of-wands.svg"
+    },
+    {
+      "id": "five-of-wands",
+      "name": "Five of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Five",
+      "suit": "Wands",
+      "image": "svg/five-of-wands.svg",
+      "vector": "svg/five-of-wands.svg"
+    },
+    {
+      "id": "six-of-wands",
+      "name": "Six of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Six",
+      "suit": "Wands",
+      "image": "svg/six-of-wands.svg",
+      "vector": "svg/six-of-wands.svg"
+    },
+    {
+      "id": "seven-of-wands",
+      "name": "Seven of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Seven",
+      "suit": "Wands",
+      "image": "svg/seven-of-wands.svg",
+      "vector": "svg/seven-of-wands.svg"
+    },
+    {
+      "id": "eight-of-wands",
+      "name": "Eight of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Eight",
+      "suit": "Wands",
+      "image": "svg/eight-of-wands.svg",
+      "vector": "svg/eight-of-wands.svg"
+    },
+    {
+      "id": "nine-of-wands",
+      "name": "Nine of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Nine",
+      "suit": "Wands",
+      "image": "svg/nine-of-wands.svg",
+      "vector": "svg/nine-of-wands.svg"
+    },
+    {
+      "id": "ten-of-wands",
+      "name": "Ten of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Ten",
+      "suit": "Wands",
+      "image": "svg/ten-of-wands.svg",
+      "vector": "svg/ten-of-wands.svg"
+    },
+    {
+      "id": "page-of-wands",
+      "name": "Page of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Page",
+      "suit": "Wands",
+      "image": "svg/page-of-wands.svg",
+      "vector": "svg/page-of-wands.svg"
+    },
+    {
+      "id": "knight-of-wands",
+      "name": "Knight of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Knight",
+      "suit": "Wands",
+      "image": "svg/knight-of-wands.svg",
+      "vector": "svg/knight-of-wands.svg"
+    },
+    {
+      "id": "queen-of-wands",
+      "name": "Queen of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "Queen",
+      "suit": "Wands",
+      "image": "svg/queen-of-wands.svg",
+      "vector": "svg/queen-of-wands.svg"
+    },
+    {
+      "id": "king-of-wands",
+      "name": "King of Wands",
+      "arcana": "Minor Arcana",
+      "rank": "King",
+      "suit": "Wands",
+      "image": "svg/king-of-wands.svg",
+      "vector": "svg/king-of-wands.svg"
+    },
+    {
+      "id": "ace-of-cups",
+      "name": "Ace of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Ace",
+      "suit": "Cups",
+      "image": "svg/ace-of-cups.svg",
+      "vector": "svg/ace-of-cups.svg"
+    },
+    {
+      "id": "two-of-cups",
+      "name": "Two of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Two",
+      "suit": "Cups",
+      "image": "svg/two-of-cups.svg",
+      "vector": "svg/two-of-cups.svg"
+    },
+    {
+      "id": "three-of-cups",
+      "name": "Three of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Three",
+      "suit": "Cups",
+      "image": "svg/three-of-cups.svg",
+      "vector": "svg/three-of-cups.svg"
+    },
+    {
+      "id": "four-of-cups",
+      "name": "Four of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Four",
+      "suit": "Cups",
+      "image": "svg/four-of-cups.svg",
+      "vector": "svg/four-of-cups.svg"
+    },
+    {
+      "id": "five-of-cups",
+      "name": "Five of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Five",
+      "suit": "Cups",
+      "image": "svg/five-of-cups.svg",
+      "vector": "svg/five-of-cups.svg"
+    },
+    {
+      "id": "six-of-cups",
+      "name": "Six of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Six",
+      "suit": "Cups",
+      "image": "svg/six-of-cups.svg",
+      "vector": "svg/six-of-cups.svg"
+    },
+    {
+      "id": "seven-of-cups",
+      "name": "Seven of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Seven",
+      "suit": "Cups",
+      "image": "svg/seven-of-cups.svg",
+      "vector": "svg/seven-of-cups.svg"
+    },
+    {
+      "id": "eight-of-cups",
+      "name": "Eight of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Eight",
+      "suit": "Cups",
+      "image": "svg/eight-of-cups.svg",
+      "vector": "svg/eight-of-cups.svg"
+    },
+    {
+      "id": "nine-of-cups",
+      "name": "Nine of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Nine",
+      "suit": "Cups",
+      "image": "svg/nine-of-cups.svg",
+      "vector": "svg/nine-of-cups.svg"
+    },
+    {
+      "id": "ten-of-cups",
+      "name": "Ten of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Ten",
+      "suit": "Cups",
+      "image": "svg/ten-of-cups.svg",
+      "vector": "svg/ten-of-cups.svg"
+    },
+    {
+      "id": "page-of-cups",
+      "name": "Page of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Page",
+      "suit": "Cups",
+      "image": "svg/page-of-cups.svg",
+      "vector": "svg/page-of-cups.svg"
+    },
+    {
+      "id": "knight-of-cups",
+      "name": "Knight of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Knight",
+      "suit": "Cups",
+      "image": "svg/knight-of-cups.svg",
+      "vector": "svg/knight-of-cups.svg"
+    },
+    {
+      "id": "queen-of-cups",
+      "name": "Queen of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "Queen",
+      "suit": "Cups",
+      "image": "svg/queen-of-cups.svg",
+      "vector": "svg/queen-of-cups.svg"
+    },
+    {
+      "id": "king-of-cups",
+      "name": "King of Cups",
+      "arcana": "Minor Arcana",
+      "rank": "King",
+      "suit": "Cups",
+      "image": "svg/king-of-cups.svg",
+      "vector": "svg/king-of-cups.svg"
+    },
+    {
+      "id": "ace-of-swords",
+      "name": "Ace of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Ace",
+      "suit": "Swords",
+      "image": "svg/ace-of-swords.svg",
+      "vector": "svg/ace-of-swords.svg"
+    },
+    {
+      "id": "two-of-swords",
+      "name": "Two of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Two",
+      "suit": "Swords",
+      "image": "svg/two-of-swords.svg",
+      "vector": "svg/two-of-swords.svg"
+    },
+    {
+      "id": "three-of-swords",
+      "name": "Three of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Three",
+      "suit": "Swords",
+      "image": "svg/three-of-swords.svg",
+      "vector": "svg/three-of-swords.svg"
+    },
+    {
+      "id": "four-of-swords",
+      "name": "Four of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Four",
+      "suit": "Swords",
+      "image": "svg/four-of-swords.svg",
+      "vector": "svg/four-of-swords.svg"
+    },
+    {
+      "id": "five-of-swords",
+      "name": "Five of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Five",
+      "suit": "Swords",
+      "image": "svg/five-of-swords.svg",
+      "vector": "svg/five-of-swords.svg"
+    },
+    {
+      "id": "six-of-swords",
+      "name": "Six of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Six",
+      "suit": "Swords",
+      "image": "svg/six-of-swords.svg",
+      "vector": "svg/six-of-swords.svg"
+    },
+    {
+      "id": "seven-of-swords",
+      "name": "Seven of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Seven",
+      "suit": "Swords",
+      "image": "svg/seven-of-swords.svg",
+      "vector": "svg/seven-of-swords.svg"
+    },
+    {
+      "id": "eight-of-swords",
+      "name": "Eight of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Eight",
+      "suit": "Swords",
+      "image": "svg/eight-of-swords.svg",
+      "vector": "svg/eight-of-swords.svg"
+    },
+    {
+      "id": "nine-of-swords",
+      "name": "Nine of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Nine",
+      "suit": "Swords",
+      "image": "svg/nine-of-swords.svg",
+      "vector": "svg/nine-of-swords.svg"
+    },
+    {
+      "id": "ten-of-swords",
+      "name": "Ten of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Ten",
+      "suit": "Swords",
+      "image": "svg/ten-of-swords.svg",
+      "vector": "svg/ten-of-swords.svg"
+    },
+    {
+      "id": "page-of-swords",
+      "name": "Page of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Page",
+      "suit": "Swords",
+      "image": "svg/page-of-swords.svg",
+      "vector": "svg/page-of-swords.svg"
+    },
+    {
+      "id": "knight-of-swords",
+      "name": "Knight of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Knight",
+      "suit": "Swords",
+      "image": "svg/knight-of-swords.svg",
+      "vector": "svg/knight-of-swords.svg"
+    },
+    {
+      "id": "queen-of-swords",
+      "name": "Queen of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "Queen",
+      "suit": "Swords",
+      "image": "svg/queen-of-swords.svg",
+      "vector": "svg/queen-of-swords.svg"
+    },
+    {
+      "id": "king-of-swords",
+      "name": "King of Swords",
+      "arcana": "Minor Arcana",
+      "rank": "King",
+      "suit": "Swords",
+      "image": "svg/king-of-swords.svg",
+      "vector": "svg/king-of-swords.svg"
+    },
+    {
+      "id": "ace-of-pentacles",
+      "name": "Ace of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Ace",
+      "suit": "Pentacles",
+      "image": "svg/ace-of-pentacles.svg",
+      "vector": "svg/ace-of-pentacles.svg"
+    },
+    {
+      "id": "two-of-pentacles",
+      "name": "Two of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Two",
+      "suit": "Pentacles",
+      "image": "svg/two-of-pentacles.svg",
+      "vector": "svg/two-of-pentacles.svg"
+    },
+    {
+      "id": "three-of-pentacles",
+      "name": "Three of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Three",
+      "suit": "Pentacles",
+      "image": "svg/three-of-pentacles.svg",
+      "vector": "svg/three-of-pentacles.svg"
+    },
+    {
+      "id": "four-of-pentacles",
+      "name": "Four of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Four",
+      "suit": "Pentacles",
+      "image": "svg/four-of-pentacles.svg",
+      "vector": "svg/four-of-pentacles.svg"
+    },
+    {
+      "id": "five-of-pentacles",
+      "name": "Five of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Five",
+      "suit": "Pentacles",
+      "image": "svg/five-of-pentacles.svg",
+      "vector": "svg/five-of-pentacles.svg"
+    },
+    {
+      "id": "six-of-pentacles",
+      "name": "Six of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Six",
+      "suit": "Pentacles",
+      "image": "svg/six-of-pentacles.svg",
+      "vector": "svg/six-of-pentacles.svg"
+    },
+    {
+      "id": "seven-of-pentacles",
+      "name": "Seven of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Seven",
+      "suit": "Pentacles",
+      "image": "svg/seven-of-pentacles.svg",
+      "vector": "svg/seven-of-pentacles.svg"
+    },
+    {
+      "id": "eight-of-pentacles",
+      "name": "Eight of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Eight",
+      "suit": "Pentacles",
+      "image": "svg/eight-of-pentacles.svg",
+      "vector": "svg/eight-of-pentacles.svg"
+    },
+    {
+      "id": "nine-of-pentacles",
+      "name": "Nine of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Nine",
+      "suit": "Pentacles",
+      "image": "svg/nine-of-pentacles.svg",
+      "vector": "svg/nine-of-pentacles.svg"
+    },
+    {
+      "id": "ten-of-pentacles",
+      "name": "Ten of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Ten",
+      "suit": "Pentacles",
+      "image": "svg/ten-of-pentacles.svg",
+      "vector": "svg/ten-of-pentacles.svg"
+    },
+    {
+      "id": "page-of-pentacles",
+      "name": "Page of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Page",
+      "suit": "Pentacles",
+      "image": "svg/page-of-pentacles.svg",
+      "vector": "svg/page-of-pentacles.svg"
+    },
+    {
+      "id": "knight-of-pentacles",
+      "name": "Knight of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Knight",
+      "suit": "Pentacles",
+      "image": "svg/knight-of-pentacles.svg",
+      "vector": "svg/knight-of-pentacles.svg"
+    },
+    {
+      "id": "queen-of-pentacles",
+      "name": "Queen of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "Queen",
+      "suit": "Pentacles",
+      "image": "svg/queen-of-pentacles.svg",
+      "vector": "svg/queen-of-pentacles.svg"
+    },
+    {
+      "id": "king-of-pentacles",
+      "name": "King of Pentacles",
+      "arcana": "Minor Arcana",
+      "rank": "King",
+      "suit": "Pentacles",
+      "image": "svg/king-of-pentacles.svg",
+      "vector": "svg/king-of-pentacles.svg"
+    }
+  ]
+}
