@@ -159,7 +159,7 @@
       "group": "Order",
       "label": "Introduction",
       "selector": "#order .order-intro > p",
-      "initial": "Choose a reading and a deck. After ordering, you will receive a short questionnaire to tell me what you hope to explore."
+      "initial": "Choose a reading and a deck. After ordering, choose a general theme and optionally add a short reflective question."
     },
     {
       "id": "text24",
