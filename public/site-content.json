@@ -5,14 +5,14 @@
       "group": "Homepage",
       "label": "Headline",
       "selector": ".hero h1",
-      "initial": "A little clarity in an uncertain world."
+      "initial": "A little clarity along an ever-unfolding journey."
     },
     {
       "id": "text2",
       "group": "Homepage",
       "label": "Introduction",
       "selector": ".hero p",
-      "initial": "Personal written tarot readings for the questions that stay with you. An intimate, considered way to explore what is unfolding, what keeps returning, and what might come next."
+      "initial": "A private tarot correspondence for the questions that stay with you. An intimate, considered exploration of life's unfolding spiral, the patterns we return to, and the possibilities each turn reveals."
     },
     {
       "id": "text3",
@@ -26,7 +26,7 @@
       "group": "Homepage",
       "label": "Small note",
       "selector": ".hero-note",
-      "initial": "Individually drawn. Personally reviewed."
+      "initial": "Personal readings. Thoughtfully curated. Uniquely yours."
     },
     {
       "id": "text5",
@@ -40,7 +40,7 @@
       "group": "Process",
       "label": "Introduction",
       "selector": "#how .section-head p",
-      "initial": "There is no right way to begin. A sentence, a story, or even a feeling you have not found words for yet is enough."
+      "initial": "Each reading begins with a randomly drawn spread, unique to your individual session. The symbolism and themes of your cards are thoughtfully interpreted in a bespoke written report, bringing their imagery into conversation with your personal questions and circumstances."
     },
     {
       "id": "text7",
@@ -110,14 +110,14 @@
       "group": "Memberships",
       "label": "Introduction",
       "selector": "#ongoing .section-head p",
-      "initial": "Return to the cards regularly, with the option to connect new readings to themes from previous ones. Your history is yours to keep or let go."
+      "initial": "Return to the cards as your story unfolds. Discover recurring themes, trace your own evolution, and explore new possibilities. Your history is yours to keep or let go."
     },
     {
       "id": "text17",
       "group": "Memberships",
       "label": "Silver Thread description",
       "selector": "#ongoing .sub:nth-child(1) p",
-      "initial": "A weekly one-card reflection, with a longer synthesis at the end of the month."
+      "initial": "Four weekly one-card readings, culminating in a considered month-end synthesis that brings together recurring themes, emerging patterns and evolving perspectives. An invitation to follow the quieter threads of your unfolding story."
     },
     {
       "id": "text18",
@@ -131,27 +131,27 @@
       "group": "About",
       "label": "Heading",
       "selector": "#about > .founder > h2",
-      "initial": "A question is sometimes more revealing than an answer."
+      "initial": "We are always becoming."
     },
     {
       "id": "text20",
       "group": "About",
       "label": "Biography",
       "selector": "#about > .founder > p:first-of-type",
-      "initial": "I'm Sally, the founder of Spiral & Silver. My background in research has shaped my curiosity about the stories we tell ourselves and the possibilities we overlook. I approach tarot as a language of symbolism and reflection."
+      "initial": "I'm Sally, the founder of Spiral & Silver. My background in human-centred research has shaped my curiosity about the stories we tell ourselves, the patterns we return to, and the possibilities we overlook."
     },
     {
       "id": "text21",
       "group": "About",
       "label": "Brand philosophy",
       "selector": "#the-spiral > p:nth-of-type(1)",
-      "initial": "The spiral represents our never-ending evolution, the resilience of the human spirit and the enduring power of hope. Silver represents intuition, the quieter understanding we discover when we make space to look inward. Together, they remind us that we can revisit familiar questions with new perspectives and that there is always room to grow."
+      "initial": "The spiral represents our never-ending evolution, the resilience of the human spirit, and the enduring power of hope. Silver represents intuition and the inner mirror — the quieter wisdom we discover in moments of reflection."
     },
     {
       "id": "text22",
       "group": "About",
       "label": "My approach",
-      "selector": "#the-spiral > p:nth-of-type(2)",
+      "selector": "#the-spiral > .reading-disclosure",
       "initial": "Each reading begins with your question and a randomly drawn digital spread. I prepare and personally review an AI-assisted written interpretation that brings the cards' imagery into conversation with your experience."
     },
     {
@@ -166,14 +166,14 @@
       "group": "FAQ",
       "label": "Question 1",
       "selector": "#faq details:nth-of-type(1) summary",
-      "initial": "Do I need to believe in tarot?"
+      "initial": "Do I need to believe in magic to benefit from tarot?"
     },
     {
       "id": "text25",
       "group": "FAQ",
       "label": "Answer 1",
       "selector": "#faq details:nth-of-type(1) p",
-      "initial": "No. The cards can be approached as symbolic prompts for reflection, regardless of your spiritual beliefs."
+      "initial": "No. Tarot can be approached as a language of symbolism and metaphor, regardless of your spiritual beliefs. The cards offer an opportunity to explore familiar questions from unfamiliar perspectives, uncover patterns, and consider possibilities that may not have occurred to you before."
     },
     {
       "id": "text26",
@@ -187,21 +187,21 @@
       "group": "FAQ",
       "label": "Answer 2",
       "selector": "#faq details:nth-of-type(2) p",
-      "initial": "Cards are randomly drawn from a digital deck for your individual reading. Sarah prepares and approves the written report using the spread and your question. Tarot does not establish facts about the future or another person's thoughts."
+      "initial": "Each reading begins with a randomly drawn spread, unique to your individual session. The symbolism and themes of your cards are thoughtfully interpreted in a bespoke written report, bringing their imagery into conversation with your personal questions and circumstances."
     },
     {
       "id": "text28",
       "group": "FAQ",
       "label": "Question 3",
       "selector": "#faq details:nth-of-type(3) summary",
-      "initial": "Can I ask about relationships or my career?"
+      "initial": "What can I ask about?"
     },
     {
       "id": "text29",
       "group": "FAQ",
       "label": "Answer 3",
       "selector": "#faq details:nth-of-type(3) p",
-      "initial": "Yes. The reading can explore your own experience, values, possibilities and boundaries. It cannot determine another person's private intentions or replace qualified professional guidance."
+      "initial": "You can bring any question that invites reflection, whether it concerns relationships, career, creativity, personal growth, or a period of uncertainty. You need not have a specific question in mind; sometimes a feeling, a recurring thought, or a sense of possibility is enough."
     },
     {
       "id": "text30",
@@ -215,7 +215,7 @@
       "group": "FAQ",
       "label": "Answer 4",
       "selector": "#faq details:nth-of-type(4) p",
-      "initial": "The planned service would offer optional continuity, based on explicit permission to retain a reading history. Customers would be able to request deletion. That functionality is not enabled in this preview."
+      "initial": "The planned service will give you the option to connect new readings to themes and insights from previous ones, allowing your correspondence to evolve with you. Alternatively, you can begin each reading anew. Your history is yours to keep or let go. Optional reading-history retention and data-deletion requests will be supported once secure customer storage and privacy procedures are in place. These features are not available in this preview; please do not enter real personal information."
     },
     {
       "id": "text32",
@@ -244,6 +244,83 @@
       "label": "Answer 6",
       "selector": "#faq details:nth-of-type(6) p",
       "initial": "Payment processing, cancellation, refund and renewal terms will be finalized before launch. No payments or recurring subscriptions can be created through this preview."
+    },
+    {
+      "id": "text36",
+      "group": "About",
+      "label": "Approach to tarot",
+      "selector": ".founder-approach",
+      "initial": "I approach tarot as a language of symbolism and reflection, not as a means of predicting a predetermined future, but as an invitation to explore the many ways our lives might unfold."
+    },
+    {
+      "id": "text37",
+      "group": "About",
+      "label": "Shared meaning",
+      "selector": "#the-spiral .brand-together",
+      "initial": "Together, they remind us that we can return to familiar questions with new perspectives, and that there is no end to who we may become."
+    },
+    {
+      "id": "text38",
+      "group": "FAQ",
+      "label": "Answer 1 — paragraph 2",
+      "selector": "#faq details:nth-of-type(1) p:nth-of-type(2)",
+      "initial": "Beyond personal reflection, tarot can also serve as a creative exercise for professionals seeking to challenge assumptions, explore new ideas, and approach complex questions from different perspectives."
+    },
+    {
+      "id": "text39",
+      "group": "FAQ",
+      "label": "Answer 1 — paragraph 3",
+      "selector": "#faq details:nth-of-type(1) p:nth-of-type(3)",
+      "initial": "Its value need not lie in the supernatural, but in its capacity to inspire curiosity, imagination, and new ways of thinking."
+    },
+    {
+      "id": "text40",
+      "group": "FAQ",
+      "label": "Example question 1",
+      "selector": "#faq details:nth-of-type(3) li:nth-child(1)",
+      "initial": "What patterns am I ready to move beyond?"
+    },
+    {
+      "id": "text41",
+      "group": "FAQ",
+      "label": "Example question 2",
+      "selector": "#faq details:nth-of-type(3) li:nth-child(2)",
+      "initial": "What possibilities have I overlooked?"
+    },
+    {
+      "id": "text42",
+      "group": "FAQ",
+      "label": "Example question 3",
+      "selector": "#faq details:nth-of-type(3) li:nth-child(3)",
+      "initial": "What might I learn from this chapter of my life?"
+    },
+    {
+      "id": "text43",
+      "group": "FAQ",
+      "label": "Example question 4",
+      "selector": "#faq details:nth-of-type(3) li:nth-child(4)",
+      "initial": "How can I approach this decision from a different perspective?"
+    },
+    {
+      "id": "text44",
+      "group": "FAQ",
+      "label": "Example question 5",
+      "selector": "#faq details:nth-of-type(3) li:nth-child(5)",
+      "initial": "What might I be ready to embrace or let go of?"
+    },
+    {
+      "id": "text45",
+      "group": "FAQ",
+      "label": "Question guidance conclusion",
+      "selector": "#faq details:nth-of-type(3) p:last-of-type",
+      "initial": "The intention is not to prescribe a path, but to illuminate possibilities as you find your own way forward."
+    },
+    {
+      "id": "text46",
+      "group": "Sample reading",
+      "label": "Closing question",
+      "selector": "#sample .sample details p:last-of-type",
+      "initial": "Who might you become if you honoured your past without feeling obliged to recreate it?"
     }
   ],
   "values": {}
