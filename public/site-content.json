@@ -1,0 +1,250 @@
+{
+  "fields": [
+    {
+      "id": "text1",
+      "group": "Homepage",
+      "label": "Headline",
+      "selector": ".hero h1",
+      "initial": "A little clarity in an uncertain world."
+    },
+    {
+      "id": "text2",
+      "group": "Homepage",
+      "label": "Introduction",
+      "selector": ".hero p",
+      "initial": "Personal written tarot readings for the questions that stay with you. An intimate, considered way to explore what is unfolding, what keeps returning, and what might come next."
+    },
+    {
+      "id": "text3",
+      "group": "Homepage",
+      "label": "Eyebrow",
+      "selector": ".hero .eyebrow",
+      "initial": "A private tarot correspondence"
+    },
+    {
+      "id": "text4",
+      "group": "Homepage",
+      "label": "Small note",
+      "selector": ".hero-note",
+      "initial": "Individually drawn. Personally reviewed."
+    },
+    {
+      "id": "text5",
+      "group": "Process",
+      "label": "Heading",
+      "selector": "#how h2",
+      "initial": "Bring a question. Leave with a new perspective."
+    },
+    {
+      "id": "text6",
+      "group": "Process",
+      "label": "Introduction",
+      "selector": "#how .section-head p",
+      "initial": "There is no right way to begin. A sentence, a story, or even a feeling you have not found words for yet is enough."
+    },
+    {
+      "id": "text7",
+      "group": "Process",
+      "label": "Step 1 title",
+      "selector": "#how .step:nth-child(1) h3",
+      "initial": "Choose your spread."
+    },
+    {
+      "id": "text8",
+      "group": "Process",
+      "label": "Step 2 title",
+      "selector": "#how .step:nth-child(2) h3",
+      "initial": "Tell me your story."
+    },
+    {
+      "id": "text9",
+      "group": "Process",
+      "label": "Step 3 title",
+      "selector": "#how .step:nth-child(3) h3",
+      "initial": "Your cards are drawn."
+    },
+    {
+      "id": "text10",
+      "group": "Process",
+      "label": "Step 4 title",
+      "selector": "#how .step:nth-child(4) h3",
+      "initial": "Open your letter."
+    },
+    {
+      "id": "text11",
+      "group": "Readings",
+      "label": "Heading",
+      "selector": "#readings h2",
+      "initial": "Choose the depth of your reflection."
+    },
+    {
+      "id": "text12",
+      "group": "Readings",
+      "label": "Introduction",
+      "selector": "#readings .section-head p",
+      "initial": "From a single card to the full Celtic Cross. Every reading is written around your question, not a generic definition of the cards."
+    },
+    {
+      "id": "text13",
+      "group": "Decks",
+      "label": "Heading",
+      "selector": "#decks h2",
+      "initial": "Different imagery. Different ways of seeing."
+    },
+    {
+      "id": "text14",
+      "group": "Decks",
+      "label": "Introduction",
+      "selector": "#decks .section-head p",
+      "initial": "Choose the symbolic tradition that speaks to you. Or let the studio select the imagery suited to your question."
+    },
+    {
+      "id": "text15",
+      "group": "Memberships",
+      "label": "Heading",
+      "selector": "#ongoing h2",
+      "initial": "Some stories take time to unfold."
+    },
+    {
+      "id": "text16",
+      "group": "Memberships",
+      "label": "Introduction",
+      "selector": "#ongoing .section-head p",
+      "initial": "Return to the cards regularly, with the option to connect new readings to themes from previous ones. Your history is yours to keep or let go."
+    },
+    {
+      "id": "text17",
+      "group": "Memberships",
+      "label": "Silver Thread description",
+      "selector": "#ongoing .sub:nth-child(1) p",
+      "initial": "A weekly one-card reflection, with a longer synthesis at the end of the month."
+    },
+    {
+      "id": "text18",
+      "group": "Memberships",
+      "label": "The Turning description",
+      "selector": "#ongoing .sub:nth-child(2) p",
+      "initial": "Seven short readings exploring a single theme across seven days, concluding with a synthesis of the patterns that emerged."
+    },
+    {
+      "id": "text19",
+      "group": "About",
+      "label": "Heading",
+      "selector": "#about > .founder > h2",
+      "initial": "A question is sometimes more revealing than an answer."
+    },
+    {
+      "id": "text20",
+      "group": "About",
+      "label": "Biography",
+      "selector": "#about > .founder > p:first-of-type",
+      "initial": "I'm Sarah, the founder of Spiral & Silver. My background in research has shaped my curiosity about the stories we tell ourselves and the possibilities we overlook. I approach tarot as a language of symbolism and reflection."
+    },
+    {
+      "id": "text21",
+      "group": "About",
+      "label": "Brand philosophy",
+      "selector": "#the-spiral > p:nth-of-type(1)",
+      "initial": "The spiral represents our never-ending evolution, the resilience of the human spirit and the enduring power of hope. Silver represents intuition, the quieter understanding we discover when we make space to look inward. Together, they remind us that we can revisit familiar questions with new perspectives and that there is always room to grow."
+    },
+    {
+      "id": "text22",
+      "group": "About",
+      "label": "My approach",
+      "selector": "#the-spiral > p:nth-of-type(2)",
+      "initial": "Each reading begins with your question and a randomly drawn digital spread. I prepare and personally review an AI-assisted written interpretation that brings the cards' imagery into conversation with your experience."
+    },
+    {
+      "id": "text23",
+      "group": "Order",
+      "label": "Introduction",
+      "selector": "#order .order-intro > p",
+      "initial": "Choose a reading and a deck. After ordering, you will receive a short questionnaire to tell me what you hope to explore."
+    },
+    {
+      "id": "text24",
+      "group": "FAQ",
+      "label": "Question 1",
+      "selector": "#faq details:nth-of-type(1) summary",
+      "initial": "Do I need to believe in tarot?"
+    },
+    {
+      "id": "text25",
+      "group": "FAQ",
+      "label": "Answer 1",
+      "selector": "#faq details:nth-of-type(1) p",
+      "initial": "No. The cards can be approached as symbolic prompts for reflection, regardless of your spiritual beliefs."
+    },
+    {
+      "id": "text26",
+      "group": "FAQ",
+      "label": "Question 2",
+      "selector": "#faq details:nth-of-type(2) summary",
+      "initial": "How are readings created?"
+    },
+    {
+      "id": "text27",
+      "group": "FAQ",
+      "label": "Answer 2",
+      "selector": "#faq details:nth-of-type(2) p",
+      "initial": "Cards are randomly drawn from a digital deck for your individual reading. Sarah prepares and approves the written report using the spread and your question. Tarot does not establish facts about the future or another person's thoughts."
+    },
+    {
+      "id": "text28",
+      "group": "FAQ",
+      "label": "Question 3",
+      "selector": "#faq details:nth-of-type(3) summary",
+      "initial": "Can I ask about relationships or my career?"
+    },
+    {
+      "id": "text29",
+      "group": "FAQ",
+      "label": "Answer 3",
+      "selector": "#faq details:nth-of-type(3) p",
+      "initial": "Yes. The reading can explore your own experience, values, possibilities and boundaries. It cannot determine another person's private intentions or replace qualified professional guidance."
+    },
+    {
+      "id": "text30",
+      "group": "FAQ",
+      "label": "Question 4",
+      "selector": "#faq details:nth-of-type(4) summary",
+      "initial": "Will you remember my previous readings?"
+    },
+    {
+      "id": "text31",
+      "group": "FAQ",
+      "label": "Answer 4",
+      "selector": "#faq details:nth-of-type(4) p",
+      "initial": "The planned service would offer optional continuity, based on explicit permission to retain a reading history. Customers would be able to request deletion. That functionality is not enabled in this preview."
+    },
+    {
+      "id": "text32",
+      "group": "FAQ",
+      "label": "Question 5",
+      "selector": "#faq details:nth-of-type(5) summary",
+      "initial": "When will I receive my reading?"
+    },
+    {
+      "id": "text33",
+      "group": "FAQ",
+      "label": "Answer 5",
+      "selector": "#faq details:nth-of-type(5) p",
+      "initial": "The proposed standard turnaround is two business days, subject to confirmation at launch. The current website is a prototype and does not accept real orders."
+    },
+    {
+      "id": "text34",
+      "group": "FAQ",
+      "label": "Question 6",
+      "selector": "#faq details:nth-of-type(6) summary",
+      "initial": "How do payment, refunds and subscriptions work?"
+    },
+    {
+      "id": "text35",
+      "group": "FAQ",
+      "label": "Answer 6",
+      "selector": "#faq details:nth-of-type(6) p",
+      "initial": "Payment processing, cancellation, refund and renewal terms will be finalized before launch. No payments or recurring subscriptions can be created through this preview."
+    }
+  ],
+  "values": {}
+}
