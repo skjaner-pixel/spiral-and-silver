@@ -2,6 +2,9 @@
   "name": "spiral-and-silver",
   "compatibility_date": "2026-12-13",
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "main": "src/worker.js"
 }
