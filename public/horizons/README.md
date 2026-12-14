@@ -1,3 +1,8 @@
-# Spiral Horizons Tarot
+# Spiral Horizons Tarot assets
 
-This directory is the public asset location for the 78 supplied Spiral Horizons Tarot WebP images. Upload the unmodified WebP files from the `horizons` folder in the website-assets archive directly into this directory (not into a nested horizons folder). The storefront, sample reading, and Reader's Studio already reference `/horizons/<filename>.webp`. Preserve all filenames and case.
+The site now references the Spiral Horizons Tarot artwork at `/horizons/<card-filename>.webp`.
+
+Upload all 78 optimized WebP files from the supplied deck-assets ZIP directly into this directory:
+https://github.com/skjaner-pixel/spiral-and-silver/upload/main/public/horizons
+
+The archive includes the individually supplied Strength, Hermit, World, Star, Eight of Cups and Two of Swords replacements. Keep the filenames unchanged. Once uploaded, the homepage, sample reading and Reader's Studio can all load the deck artwork.
