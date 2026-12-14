@@ -27,6 +27,143 @@ function decodeJsonSegment(value) {
   return JSON.parse(new TextDecoder().decode(decodeBase64Url(value)));
 }
 
+
+let deckArchivePromise;
+
+async function getDeckArchive(env, origin) {
+  if (!deckArchivePromise) {
+    deckArchivePromise = (async () => {
+      const archiveUrl = new URL('/horizons/spiral-horizons-deck-assets.zip', origin);
+      const archiveResponse = await env.ASSETS.fetch(new Request(archiveUrl));
+      if (!archiveResponse.ok) throw new Error('deck-archive-unavailable');
+      return archiveResponse.arrayBuffer();
+    })().catch((error) => {
+      deckArchivePromise = null;
+      throw error;
+    });
+  }
+  return deckArchivePromise;
+}
+
+async function extractDeckImage(archiveBuffer, entryName) {
+  const view = new DataView(archiveBuffer);
+  const decoder = new TextDecoder();
+  const minimumEnd = Math.max(0, archiveBuffer.byteLength - 65557);
+  let endRecord = -1;
+
+  for (let offset = archiveBuffer.byteLength - 22; offset >= minimumEnd; offset -= 1) {
+    if (view.getUint32(offset, true) === 0x06054b50) {
+      endRecord = offset;
+      break;
+    }
+  }
+  if (endRecord < 0) throw new Error('deck-zip-directory-not-found');
+
+  const diskNumber = view.getUint16(endRecord + 4, true);
+  const directoryDisk = view.getUint16(endRecord + 6, true);
+  const entriesOnDisk = view.getUint16(endRecord + 8, true);
+  const entryCount = view.getUint16(endRecord + 10, true);
+  const directoryOffset = view.getUint32(endRecord + 16, true);
+  if (diskNumber !== 0 || directoryDisk !== 0 || entriesOnDisk !== entryCount) {
+    throw new Error('deck-zip-multidisk-not-supported');
+  }
+
+  let offset = directoryOffset;
+  for (let index = 0; index < entryCount; index += 1) {
+    if (view.getUint32(offset, true) !== 0x02014b50) {
+      throw new Error('deck-zip-directory-entry-invalid');
+    }
+    const method = view.getUint16(offset + 10, true);
+    const compressedSize = view.getUint32(offset + 20, true);
+    const uncompressedSize = view.getUint32(offset + 24, true);
+    const nameLength = view.getUint16(offset + 28, true);
+    const extraLength = view.getUint16(offset + 30, true);
+    const commentLength = view.getUint16(offset + 32, true);
+    const localHeaderOffset = view.getUint32(offset + 42, true);
+    const name = decoder.decode(new Uint8Array(archiveBuffer, offset + 46, nameLength));
+
+    if (name === entryName) {
+      if (view.getUint32(localHeaderOffset, true) !== 0x04034b50) {
+        throw new Error('deck-zip-local-header-invalid');
+      }
+      const localNameLength = view.getUint16(localHeaderOffset + 26, true);
+      const localExtraLength = view.getUint16(localHeaderOffset + 28, true);
+      const dataOffset = localHeaderOffset + 30 + localNameLength + localExtraLength;
+      const compressed = new Uint8Array(archiveBuffer, dataOffset, compressedSize);
+      let imageBuffer;
+
+      if (method === 0) {
+        imageBuffer = compressed.slice().buffer;
+      } else if (method === 8) {
+        const stream = new Blob([compressed]).stream().pipeThrough(
+          new DecompressionStream('deflate-raw')
+        );
+        imageBuffer = await new Response(stream).arrayBuffer();
+      } else {
+        throw new Error('deck-zip-compression-not-supported');
+      }
+
+      if (imageBuffer.byteLength !== uncompressedSize) {
+        throw new Error('deck-zip-image-size-mismatch');
+      }
+      return imageBuffer;
+    }
+
+    offset += 46 + nameLength + extraLength + commentLength;
+  }
+  return null;
+}
+
+async function serveDeckImage(request, env, entryName) {
+  if (!['GET', 'HEAD'].includes(request.method)) {
+    return new Response('Method not allowed', { status: 405 });
+  }
+
+  const edgeCache = typeof caches !== 'undefined' ? caches.default : null;
+  if (edgeCache && request.method === 'GET') {
+    try {
+      const cached = await edgeCache.match(request);
+      if (cached) return cached;
+    } catch {
+      // Continue to the bundled archive if the edge cache is unavailable.
+    }
+  }
+
+  try {
+    const archive = await getDeckArchive(env, new URL(request.url).origin);
+    const imageBuffer = await extractDeckImage(archive, entryName);
+    if (!imageBuffer) return new Response('Deck image not found', { status: 404 });
+
+    const response = new Response(request.method === 'HEAD' ? null : imageBuffer, {
+      status: 200,
+      headers: {
+        'Content-Type': 'image/webp',
+        'Content-Length': String(imageBuffer.byteLength),
+        'Cache-Control': 'public, max-age=31536000, immutable',
+        'X-Content-Type-Options': 'nosniff',
+      },
+    });
+
+    if (edgeCache && request.method === 'GET') {
+      try {
+        await edgeCache.put(request, response.clone());
+      } catch {
+        // Browser caching remains available if the edge cache rejects this entry.
+      }
+    }
+    return response;
+  } catch {
+    return new Response('Deck image could not be read', {
+      status: 500,
+      headers: {
+        'Cache-Control': 'no-store',
+        'Content-Type': 'text/plain; charset=utf-8',
+        'X-Content-Type-Options': 'nosniff',
+      },
+    });
+  }
+}
+
 async function authorize(request, env) {
   const rawTeam = String(env.ACCESS_TEAM_DOMAIN || '').trim();
   const team = rawTeam
@@ -159,11 +296,17 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     let path;
+    let decodedPath;
 
     try {
-      path = decodeURIComponent(url.pathname).replace(/\/+$/, '').toLowerCase();
+      decodedPath = decodeURIComponent(url.pathname).replace(/\/+$/, '');
+      path = decodedPath.toLowerCase();
     } catch {
       return reply('Invalid URL', 400);
+    }
+
+    if (/^\/horizons\/[A-Za-z0-9_-]+\.webp$/i.test(decodedPath)) {
+      return serveDeckImage(request, env, decodedPath.slice(1));
     }
 
     const aliases = {
