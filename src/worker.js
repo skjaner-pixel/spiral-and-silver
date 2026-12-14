@@ -54,6 +54,7 @@ async function authorize(request, env) {
     return { ok: false, reason: 'access-jwt-too-large' };
   }
 
+  let verificationStage = 'decode-jwt';
   try {
     const parts = token.split('.');
     if (parts.length !== 3) {
@@ -94,6 +95,7 @@ async function authorize(request, env) {
       return { ok: false, reason: 'email-mismatch' };
     }
 
+    verificationStage = 'fetch-signing-keys';
     const certsResponse = await fetch(`${issuer}/cdn-cgi/access/certs`, {
       headers: { Accept: 'application/json' },
       redirect: 'error',
@@ -102,6 +104,7 @@ async function authorize(request, env) {
       return { ok: false, reason: `signing-keys-unavailable-${certsResponse.status}` };
     }
 
+    verificationStage = 'read-signing-keys';
     const certSet = await certsResponse.json();
     if (!Array.isArray(certSet.keys)) {
       return { ok: false, reason: 'signing-keys-invalid-response' };
@@ -117,6 +120,7 @@ async function authorize(request, env) {
       return { ok: false, reason: 'signing-key-not-found' };
     }
 
+    verificationStage = 'import-signing-key';
     const publicKey = await crypto.subtle.importKey(
       'jwk',
       jwk,
@@ -125,10 +129,14 @@ async function authorize(request, env) {
       ['verify'],
     );
 
+    verificationStage = 'decode-signature';
+    const signature = decodeBase64Url(encodedSignature);
+
+    verificationStage = 'verify-signature';
     const signatureValid = await crypto.subtle.verify(
       'RSASSA-PKCS1-v1_5',
       publicKey,
-      decodeBase64Url(encodedSignature),
+      signature,
       new TextEncoder().encode(`${encodedHeader}.${encodedPayload}`),
     );
 
@@ -138,9 +146,12 @@ async function authorize(request, env) {
 
     return { ok: true };
   } catch (error) {
-    // Log only the error message; never log the Access token or its claims.
-    console.error('Readers Studio Access verification failed:', error?.message || 'unknown-error');
-    return { ok: false, reason: 'token-verification-error' };
+    // Report only a safe stage and standard error name; never expose token or claims.
+    const errorName = /^[A-Za-z]+$/.test(error?.name || '') ? error.name : 'Error';
+    return {
+      ok: false,
+      reason: `verification-${verificationStage}-${errorName}`,
+    };
   }
 }
 
