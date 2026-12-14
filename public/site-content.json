@@ -19,7 +19,7 @@
       "group": "Homepage",
       "label": "Eyebrow",
       "selector": ".hero .eyebrow",
-      "initial": "A private tarot correspondence"
+      "initial": "Tarot After Hours · Private written readings"
     },
     {
       "id": "text4",
@@ -96,7 +96,7 @@
       "group": "Our deck",
       "label": "Introduction",
       "selector": "#decks .section-head p",
-      "initial": "Rooted in the timeless symbolism of the Rider–Waite–Smith tradition, The Argent Universe brings classical tarot imagery into the reflective world of Spiral & Silver."
+      "initial": "Rooted in the timeless symbolism of the Rider–Waite–Smith tradition, The Argent Universe brings classical tarot imagery into the reflective world of Tarot After Hours."
     },
     {
       "id": "text15",
@@ -138,7 +138,7 @@
       "group": "About",
       "label": "Biography",
       "selector": "#about > .founder > p:first-of-type",
-      "initial": "I'm Sally, the founder of Spiral & Silver. My background in human-centred research has shaped my curiosity about the stories we tell ourselves, the patterns we return to, and the possibilities we overlook."
+      "initial": "I'm Sally, the founder of Tarot After Hours. My background in human-centred research has shaped my curiosity about the stories we tell ourselves, the patterns we return to, and the possibilities we overlook."
     },
     {
       "id": "text21",
