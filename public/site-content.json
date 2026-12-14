@@ -159,7 +159,7 @@
       "group": "Order",
       "label": "Introduction",
       "selector": "#order .order-intro > p",
-      "initial": "Choose your reading. After ordering, choose a general theme and optionally add a short reflective question."
+      "initial": "Choose your reading. After ordering, explore a life chapter and select a question or broader reflection."
     },
     {
       "id": "text24",
