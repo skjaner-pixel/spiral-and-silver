@@ -89,14 +89,14 @@
       "group": "Our deck",
       "label": "Heading",
       "selector": "#decks h2",
-      "initial": "The Argent Universe"
+      "initial": "Spiral Horizons Tarot"
     },
     {
       "id": "text14",
       "group": "Our deck",
       "label": "Introduction",
       "selector": "#decks .section-head p",
-      "initial": "Rooted in the timeless symbolism of the Rider–Waite–Smith tradition, The Argent Universe brings classical tarot imagery into the reflective world of Tarot After Hours."
+      "initial": "Rooted in the symbolism of the Rider–Waite–Smith tradition, Spiral Horizons Tarot pairs familiar imagery with brilliant skies that capture the vivacity and rich textures of a life fully lived."
     },
     {
       "id": "text15",
