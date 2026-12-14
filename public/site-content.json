@@ -86,17 +86,17 @@
     },
     {
       "id": "text13",
-      "group": "Decks",
+      "group": "Our deck",
       "label": "Heading",
       "selector": "#decks h2",
-      "initial": "Different imagery. Different ways of seeing."
+      "initial": "The Argent Universe"
     },
     {
       "id": "text14",
-      "group": "Decks",
+      "group": "Our deck",
       "label": "Introduction",
       "selector": "#decks .section-head p",
-      "initial": "Choose the symbolic tradition that speaks to you. Or let the studio select the imagery suited to your question."
+      "initial": "Rooted in the timeless symbolism of the Rider–Waite–Smith tradition, The Argent Universe brings classical tarot imagery into the reflective world of Spiral & Silver."
     },
     {
       "id": "text15",
@@ -159,7 +159,7 @@
       "group": "Order",
       "label": "Introduction",
       "selector": "#order .order-intro > p",
-      "initial": "Choose a reading and a deck. After ordering, choose a general theme and optionally add a short reflective question."
+      "initial": "Choose your reading. After ordering, choose a general theme and optionally add a short reflective question."
     },
     {
       "id": "text24",
