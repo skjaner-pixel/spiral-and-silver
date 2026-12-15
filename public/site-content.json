@@ -5,42 +5,42 @@
       "group": "Homepage",
       "label": "Headline",
       "selector": ".hero h1",
-      "initial": "A little clarity along an ever-unfolding journey."
+      "initial": "See what comes to light after dark."
     },
     {
       "id": "text2",
       "group": "Homepage",
       "label": "Introduction",
       "selector": ".hero p",
-      "initial": "A private tarot correspondence for the questions that stay with you. An intimate, considered exploration of life's unfolding spiral, the patterns we return to, and the possibilities each turn reveals."
+      "initial": "Spiral & Silver is tarot for the things we haven't quite found the words for. The feelings beneath the surface, the questions we keep returning to, and the possibilities we haven't yet considered. A chance to look closer, think differently and live a little more boldly."
     },
     {
       "id": "text3",
       "group": "Homepage",
       "label": "Eyebrow",
       "selector": ".hero .eyebrow",
-      "initial": "Spiral & Silver · Private written readings"
+      "initial": "Spiral & Silver · Tarot after dark"
     },
     {
       "id": "text4",
       "group": "Homepage",
       "label": "Small note",
       "selector": ".hero-note",
-      "initial": "Personal readings. Thoughtfully curated. Uniquely yours."
+      "initial": "Curiosity. Courage. A life fully lived."
     },
     {
       "id": "text5",
       "group": "Process",
       "label": "Heading",
       "selector": "#how h2",
-      "initial": "Bring a question. Leave with a new perspective."
+      "initial": "Bring your questions. See them in a different light."
     },
     {
       "id": "text6",
       "group": "Process",
       "label": "Introduction",
       "selector": "#how .section-head p",
-      "initial": "Each reading begins with a randomly drawn spread, unique to your individual session. The symbolism and themes of your cards are thoughtfully interpreted in a bespoke written report, bringing their imagery into conversation with your personal questions and circumstances."
+      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. You receive a personal written interpretation to reflect on in your own time."
     },
     {
       "id": "text7",
@@ -75,14 +75,14 @@
       "group": "Readings",
       "label": "Heading",
       "selector": "#readings h2",
-      "initial": "Choose the depth of your reflection."
+      "initial": "How deep do you want to go?"
     },
     {
       "id": "text12",
       "group": "Readings",
       "label": "Introduction",
       "selector": "#readings .section-head p",
-      "initial": "From a single card to the full Celtic Cross. Every reading is written around your question, not a generic definition of the cards."
+      "initial": "From a single card to the full Celtic Cross, every reading is an invitation to look beyond the obvious. Your question shapes the interpretation, rather than a generic definition of the cards."
     },
     {
       "id": "text13",
@@ -103,14 +103,14 @@
       "group": "Memberships",
       "label": "Heading",
       "selector": "#ongoing h2",
-      "initial": "Some stories take time to unfold."
+      "initial": "There is always more to the story."
     },
     {
       "id": "text16",
       "group": "Memberships",
       "label": "Introduction",
       "selector": "#ongoing .section-head p",
-      "initial": "Return to the cards as your story unfolds. Discover recurring themes, trace your own evolution, and explore new possibilities. Your history is yours to keep or let go."
+      "initial": "Life rarely unfolds in a straight line. Return to the cards to explore recurring themes, notice what is changing and make room for new perspectives. Your history is yours to keep or let go."
     },
     {
       "id": "text17",
@@ -131,21 +131,21 @@
       "group": "About",
       "label": "Heading",
       "selector": "#about > .founder > h2",
-      "initial": "We are always becoming."
+      "initial": "Life is worth getting curious about."
     },
     {
       "id": "text20",
       "group": "About",
       "label": "Biography",
       "selector": "#about > .founder > p:first-of-type",
-      "initial": "I'm Sally, the founder of Spiral & Silver. My background in human-centred research has shaped my curiosity about the stories we tell ourselves, the patterns we return to, and the possibilities we overlook."
+      "initial": "I'm Sally, the founder of Spiral & Silver. My background in human-centred research has shaped my fascination with what lies beneath the surface: the stories we tell ourselves, the patterns we return to and the things we haven't yet thought to question."
     },
     {
       "id": "text21",
       "group": "About",
       "label": "Brand philosophy",
       "selector": "#the-spiral > p:nth-of-type(1)",
-      "initial": "The spiral represents our never-ending evolution, the resilience of the human spirit, and the enduring power of hope. Silver represents intuition and the inner mirror — the quieter wisdom we discover in moments of reflection."
+      "initial": "The spiral represents the resilience of the human spirit and our capacity to keep growing, even when life takes us back to familiar places. Silver evokes the light that makes things visible after dark. Together, they are also the names of our two companions: Spiral, a white cat, and Silver, a black moth."
     },
     {
       "id": "text22",
@@ -159,7 +159,7 @@
       "group": "Order",
       "label": "Introduction",
       "selector": "#order .order-intro > p",
-      "initial": "Choose your reading. After ordering, explore a life chapter and select a question or broader reflection."
+      "initial": "Choose your reading, then explore the chapter of life you're in and the question you want to bring into the light."
     },
     {
       "id": "text24",
@@ -173,7 +173,7 @@
       "group": "FAQ",
       "label": "Answer 1",
       "selector": "#faq details:nth-of-type(1) p",
-      "initial": "No. Tarot can be approached as a language of symbolism and metaphor, regardless of your spiritual beliefs. The cards offer an opportunity to explore familiar questions from unfamiliar perspectives, uncover patterns, and consider possibilities that may not have occurred to you before."
+      "initial": "No. You don't need to believe in magic to be curious about your own life. Tarot offers a symbolic language for exploring feelings, assumptions, patterns and possibilities that might otherwise go unnoticed."
     },
     {
       "id": "text26",
@@ -187,7 +187,7 @@
       "group": "FAQ",
       "label": "Answer 2",
       "selector": "#faq details:nth-of-type(2) p",
-      "initial": "Each reading begins with a randomly drawn spread, unique to your individual session. The symbolism and themes of your cards are thoughtfully interpreted in a bespoke written report, bringing their imagery into conversation with your personal questions and circumstances."
+      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. You receive a personal written interpretation to reflect on in your own time."
     },
     {
       "id": "text28",
@@ -250,14 +250,14 @@
       "group": "About",
       "label": "Approach to tarot",
       "selector": ".founder-approach",
-      "initial": "I approach tarot as a language of symbolism and reflection, not as a means of predicting a predetermined future, but as an invitation to explore the many ways our lives might unfold."
+      "initial": "I believe in the value of looking a little closer, especially when life is complicated. Tarot is a language of symbolism and imagination, not a way to predict the future. It invites us to explore what we might have missed and consider what we could do with what we discover."
     },
     {
       "id": "text37",
       "group": "About",
       "label": "Shared meaning",
       "selector": "#the-spiral .brand-together",
-      "initial": "Together, they remind us that we can return to familiar questions with new perspectives, and that there is no end to who we may become."
+      "initial": "Our philosophy is affirmative, not because life is always easy, but because it is worth experiencing in all its complexity. We believe there is courage in curiosity, humour in our contradictions and possibility in every new perspective."
     },
     {
       "id": "text38",
@@ -271,7 +271,7 @@
       "group": "FAQ",
       "label": "Answer 1 — paragraph 3",
       "selector": "#faq details:nth-of-type(1) p:nth-of-type(3)",
-      "initial": "Its value need not lie in the supernatural, but in its capacity to inspire curiosity, imagination, and new ways of thinking."
+      "initial": "You don't need certainty about the unseen to find value in imagination, curiosity and a willingness to question the familiar."
     },
     {
       "id": "text40",
@@ -313,7 +313,7 @@
       "group": "FAQ",
       "label": "Question guidance conclusion",
       "selector": "#faq details:nth-of-type(3) p:last-of-type",
-      "initial": "The intention is not to prescribe a path, but to illuminate possibilities as you find your own way forward."
+      "initial": "The cards do not tell you what to do. They invite you to see more of the story, and the next chapter remains yours to write."
     },
     {
       "id": "text46",
