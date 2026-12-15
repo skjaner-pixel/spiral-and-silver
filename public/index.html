@@ -248,57 +248,134 @@ body{background:#fff!important;color:#111!important}
 .nav .button{background:#fff!important;color:#111!important;border:2px solid #fff!important;box-shadow:3px 3px 0 #ff1685!important}
 .nav .button:hover{background:#ff1685!important;color:#111!important;border-color:#111!important}
 .nav .brand:focus-visible,.nav-links a:focus-visible,.nav .button:focus-visible{outline:3px solid #38bdf0!important;outline-offset:4px}
-</style><style id="ttgl-cosmic-sky-art-direction">
-/* Painted cosmic horizons: vivid, adventurous, hand-inked accents on a white canvas. */
-:root{--paper:#fff;--white:#fff;--ink:#10101a;--muted:#45465a;--line:#171727;--plum:#111;--sky:#29d8ff;--cobalt:#344be0;--violet:#8e57ef;--emerald:#52f0a1;--pink:#ff1685;--coral:#ff654f;--sun:#ffdc63}
-html,body,#store,#main,.section{background:#fff!important;color:#111!important}
+</style><style id="ttgl-cosmic-sky-colour-revision">
+/* Spiral & Silver — vivid cosmic-night and painterly sunset palette. Keep the real tarot cards as the artwork. */
+:root{
+ --paper:#fff;--white:#fff;--ink:#111326;--muted:#55556a;--line:#d6d5e2;
+ --night:#101638;--indigo:#252b79;--violet:#7660ba;--lilac:#e9e3ff;
+ --cyan:#31d5ee;--blue:#3477df;--green:#63e5a0;
+ --coral:#ff8764;--orange:#ffad58;--gold:#ffe18a;--cream:#fff2dc;
+ --plum:#171b50;--sun:#ffe18a;--pink:#e77db4
+}
+html,body,#store,#main{background:#fff!important;color:var(--ink)!important}
 body{background:#fff!important}
-h1,h2{font-family:'Arial Black','Trebuchet MS',Arial,sans-serif!important;font-weight:900!important;letter-spacing:-.055em!important;line-height:1.02!important}
-.hero h1 em{color:#ff1685!important;text-decoration:underline wavy #29d8ff!important;text-decoration-thickness:3px!important;text-underline-offset:.15em!important}
-.hero .eyebrow{color:#111!important}
-.hero .eyebrow:before{content:"✦";color:#ff1685;margin-right:8px;font-size:15px}
-.hero-art{background:#0a102c url('/art/cosmic-horizon.svg') center 49%/cover no-repeat!important;border:3px solid #111!important;border-radius:2px 8px 3px 6px!important;box-shadow:8px 8px 0 #ff1685!important;isolation:isolate}
-.hero-art:before{border:2px solid #ffffffa8!important;border-radius:48% 52% 49% 51%!important;box-shadow:0 0 0 23px #29d8ff22,0 0 0 52px #ff16851c!important}
-.hero-art:after{color:#ffdc63!important;text-shadow:2px 2px 0 #111,-2px -2px 0 #111!important}
-.hero-art .art-card{border:3px solid #111!important;border-radius:2px 7px 3px 5px!important;background:#fff!important;padding:4px!important;box-shadow:5px 6px 0 #111!important}
-.hero-art .art-card.left{box-shadow:6px 7px 0 #29d8ff!important}
-.hero-art .art-card.right{box-shadow:6px 7px 0 #ff654f!important}
-.hero-art .art-card.center{box-shadow:6px 7px 0 #ffdc63!important}
+h1,h2,h3{font-family:'Trebuchet MS',Arial,sans-serif!important;font-weight:800!important;letter-spacing:-.045em!important}
+h1,h2{line-height:1.06!important}
+.hero h1 em{color:var(--indigo)!important;text-decoration:underline wavy var(--coral)!important;text-decoration-thickness:3px!important;text-underline-offset:.16em!important}
+.hero .eyebrow{color:var(--indigo)!important}
+.hero .eyebrow:before{content:"✦";color:var(--coral);margin-right:8px}
+.hero-art{
+ background-color:#11183f!important;
+ background-image:radial-gradient(circle,#eafcff 1.1px,transparent 1.7px),radial-gradient(circle,#ffe18a 1px,transparent 1.7px),radial-gradient(circle,#7b73df 1px,transparent 1.7px)!important;
+ background-size:43px 43px,67px 67px,91px 91px!important;
+ background-position:3px 8px,22px 31px,45px 18px!important;
+ border:2px solid #111!important;border-radius:3px 8px 4px 7px!important;
+ box-shadow:7px 7px 0 var(--violet)!important;isolation:isolate
+}
+.hero-art:before{border:1px solid #e8faff9c!important;border-radius:47% 53% 49% 51%!important;box-shadow:0 0 0 24px #31d5ee20,0 0 0 54px #7660ba25!important}
+.hero-art:after{content:"✦"!important;inset:7% 8% auto auto!important;z-index:3!important;color:var(--gold)!important;background:none!important;font-size:54px!important;text-shadow:2px 2px 0 #111!important;opacity:1!important}
+.hero-art .art-card{border:2px solid #111!important;border-radius:3px 7px 4px 6px!important;background:#fff!important;padding:4px!important;box-shadow:5px 6px 0 #111!important}
+.hero-art .art-card.left{box-shadow:5px 6px 0 var(--cyan)!important}
+.hero-art .art-card.right{box-shadow:5px 6px 0 var(--coral)!important}
+.hero-art .art-card.center{box-shadow:5px 6px 0 var(--gold)!important}
 .hero-art .art-card img{filter:none!important}
-.art-caption{background:#fff!important;color:#111!important;border:2px solid #111!important;box-shadow:3px 3px 0 #ff1685!important}
-.button,#workflow button{background:#111!important;color:#fff!important;border:2px solid #111!important;border-radius:2px 6px 3px 4px!important;box-shadow:4px 4px 0 #ff1685!important;font-weight:800!important}
-.button:hover,#workflow button:hover{background:#ff1685!important;color:#111!important;transform:translate(-1px,-1px) rotate(.3deg)!important}
-.nav{background:#080b1c!important;color:#fff!important;border-bottom:4px solid #ff1685!important;box-shadow:0 3px 0 #29d8ff!important}
+.art-caption{background:#fff!important;color:#111!important;border:1px solid #111!important;box-shadow:3px 3px 0 var(--coral)!important}
+.nav{background:#0b102b!important;color:#fff!important;border:0!important;border-bottom:3px solid var(--cyan)!important;box-shadow:0 3px 0 var(--violet)!important}
 .nav .brand,.nav .brand-lockup,.nav-links a{color:#fff!important}
-.nav .button{background:#fff!important;color:#111!important;border:2px solid #fff!important;box-shadow:3px 3px 0 #ff1685!important}
-.nav .button:hover{background:#ffdc63!important;color:#111!important}
-.nav-links a:hover{color:#ffdc63!important}
-.section{border-color:#171727!important}
-.section .eyebrow{color:#344be0!important}
-.step{border-top:3px solid #111!important}
-.step:nth-child(1){border-top-color:#29d8ff!important}.step:nth-child(2){border-top-color:#8e57ef!important}.step:nth-child(3){border-top-color:#ff1685!important}.step:nth-child(4){border-top-color:#ffdc63!important}
-.step .num{color:#ff1685!important}
-.quote{background:#ffb36c url('/art/sunset-horizon.svg') center 64%/cover no-repeat!important;color:#111!important;border:3px solid #111!important;border-left:9px solid #ff1685!important;box-shadow:7px 7px 0 #344be0!important;position:relative}
-.quote p{color:#111!important;text-shadow:1px 1px 0 #fff, -1px -1px 0 #fff!important;font-weight:900!important}
-.quote .eyebrow{color:#111!important;text-shadow:0 1px 0 #fff}
-#readings .product,.sub,.order-form,#workflow .panel,#workflow .card,.question-guide,.demo-note,#workflow .notice{background:#fff!important;color:#111!important;border:2px solid #111!important;border-radius:2px 7px 3px 5px!important;box-shadow:4px 4px 0 #111!important}
-#readings .product:nth-child(1){box-shadow:4px 4px 0 #29d8ff!important}
-#readings .product:nth-child(2){box-shadow:4px 4px 0 #8e57ef!important}
-#readings .product:nth-child(3){box-shadow:4px 4px 0 #ff1685!important}
-#readings .product:nth-child(4){box-shadow:4px 4px 0 #ffdc63!important}
-#readings .product.featured,.sub:first-child{background:#fff!important;border-top:5px solid #ff1685!important}
-#sample .sample{background:#fff!important;color:#111!important;border:2px solid #111!important;box-shadow:6px 6px 0 #29d8ff!important}
-#sample .sample p,#sample .sample .eyebrow{color:#222!important}
-#decks .deck-visual{background:#fff!important;border:2px solid #111!important;box-shadow:4px 4px 0 #8e57ef!important}
-#intake .ritual-option:has(input:checked),#workflow .ritual-option:has(input:checked),.choice:has(input:checked){background:#fff!important;border:2px solid #ff1685!important;box-shadow:inset 4px 0 #ff1685!important}
-#workflow .progress span{background:#ff1685!important;border:1px solid #111!important}
-.after-hours-feature{background:#fff!important;color:#111!important;border:3px solid #111!important;box-shadow:7px 7px 0 #ff1685!important}
-.after-hours-feature .eyebrow{color:#344be0!important}.after-hours-feature .series-line{color:#8e3de0!important}
-.after-hours-feature:before{color:#ffdc63!important;text-shadow:2px 2px 0 #111!important}
-.footer{background:#080b1c!important;color:#fff!important;border-top:4px solid #ff1685!important}
+.nav .brand .after-hours-mark{color:#fff!important;--mark-eye:var(--gold)}
+.nav-links a:hover{color:var(--gold)!important}
+.nav .button{background:var(--gold)!important;color:#111!important;border:1px solid #111!important;box-shadow:3px 3px 0 var(--coral)!important}
+.nav .button:hover{background:var(--cyan)!important;color:#111!important}
+.button,#workflow button{background:var(--night)!important;color:#fff!important;border:2px solid var(--night)!important;border-radius:3px 7px 4px 6px!important;box-shadow:4px 4px 0 var(--cyan)!important;font-weight:700!important}
+.button:hover,#workflow button:hover{background:var(--indigo)!important;color:#fff!important;transform:translate(-1px,-1px)!important}
+.button.outline,#workflow button.secondary{background:transparent!important;color:var(--night)!important;border:2px solid var(--night)!important;box-shadow:3px 3px 0 var(--coral)!important}
+.button.outline:hover,#workflow button.secondary:hover{background:var(--lilac)!important;color:var(--night)!important}
+.section{border-color:#d8d5e6!important}
+.section .eyebrow{color:var(--indigo)!important}
+#how{background:#fff!important}
+#how .step{border-top:3px solid var(--cyan)!important}
+#how .step:nth-child(2){border-top-color:var(--violet)!important}
+#how .step:nth-child(3){border-top-color:var(--coral)!important}
+#how .step:nth-child(4){border-top-color:var(--gold)!important}
+#how .step .num{color:var(--indigo)!important}
+#how .quote{background:var(--cream)!important;color:var(--night)!important;border:2px solid var(--night)!important;border-left:8px solid var(--coral)!important;box-shadow:6px 6px 0 var(--violet)!important}
+#how .quote p{color:var(--night)!important;text-shadow:none!important}
+#how .quote .eyebrow{color:var(--indigo)!important}
+#expect{background:#f0edff!important}
+#expect .deliverables{background:transparent!important}
+#expect .question-guide{background:#fff!important;border:1px solid #c5b9ec!important;box-shadow:4px 4px 0 #c6eefa!important}
+#expect .question-guide>div:first-child{border-right:1px solid #d8d1ed}
+#readings{background:#fff!important}
+#readings .product{background:#fff!important;border:1px solid #b8b7cb!important;box-shadow:4px 4px 0 #d9d7e8!important}
+#readings .product:nth-child(1){border-top:5px solid var(--cyan)!important}
+#readings .product:nth-child(2){border-top:5px solid var(--violet)!important}
+#readings .product:nth-child(3){border-top:5px solid var(--coral)!important}
+#readings .product:nth-child(4){border-top:5px solid var(--gold)!important}
+#readings .product.featured{background:#fff9e9!important;border-color:#c5b98e!important}
+#readings .product .index{color:var(--indigo)!important}
+#readings .mini-card{background:#f0edff!important;color:var(--indigo)!important;border-color:#8c82bf!important}
+#ongoing{background:#171b50!important;color:#fff!important;border-top:4px solid var(--violet)!important}
+#ongoing .eyebrow,#ongoing .section-head p{color:#e4e2ff!important}
+#ongoing h2,#ongoing h3{color:#fff!important}
+#ongoing .sub{background:#fff!important;color:#111326!important;border:2px solid #111!important;box-shadow:6px 6px 0 var(--cyan)!important}
+#ongoing .sub:nth-child(2){box-shadow:6px 6px 0 var(--coral)!important}
+#ongoing .sub .eyebrow{color:var(--indigo)!important}
+#ongoing .sub h3{color:var(--night)!important}
+#ongoing .sub p{color:#505064!important}
+#ongoing .sub .price{color:var(--indigo)!important}
+#ongoing .sub .button{background:var(--indigo)!important;color:#fff!important;box-shadow:3px 3px 0 var(--gold)!important}
+#ongoing .sub .button.outline{background:#fff!important;color:var(--indigo)!important;border-color:var(--indigo)!important;box-shadow:3px 3px 0 var(--coral)!important}
+#decks{background:#eaf9ff!important}
+#decks .signature-gallery img{border:1px solid #111!important;box-shadow:5px 5px 0 var(--violet)!important}
+#decks .signature-gallery figure:nth-child(2) img{box-shadow:5px 5px 0 var(--cyan)!important}
+#decks .signature-gallery figure:nth-child(3) img{box-shadow:5px 5px 0 var(--coral)!important}
+#decks .signature-copy h3{color:var(--indigo)!important}
+#decks .deck-visual{background:#f0edff!important;border:1px solid #aaa1d0!important;box-shadow:4px 4px 0 var(--violet)!important}
+#sample.dark{background:#101638!important;color:#fff!important;border-top:4px solid var(--cyan)!important}
+#sample.dark .eyebrow,#sample.dark p,#sample.dark h2{color:#fff!important}
+#sample .sample{background:#fff!important;color:#111326!important;border:2px solid #fff!important;box-shadow:6px 6px 0 var(--coral)!important}
+#sample .sample p,#sample .sample .eyebrow{color:#343449!important}
+#sample .sample h3{color:var(--indigo)!important}
+#sample .sample-deck-card{border:1px solid #111!important;box-shadow:3px 4px 0 var(--violet)!important}
+#sample .button.outline{background:#fff!important;color:var(--night)!important;border-color:#fff!important;box-shadow:3px 3px 0 var(--gold)!important}
+#sample .button.outline:hover{background:var(--gold)!important}
+#after-hours{background:#fff1df!important}
+#after-hours .after-hours-feature{background:#fffaf1!important;border:2px solid #111!important;box-shadow:7px 7px 0 var(--coral)!important}
+#after-hours .after-hours-feature h2{color:var(--night)!important}
+#after-hours .after-hours-feature h2 em{color:var(--indigo)!important;text-decoration-color:var(--coral)!important}
+#after-hours .after-hours-feature .series-line{color:var(--indigo)!important}
+#after-hours .character-card{background:#fff!important;border:1px solid #111!important;box-shadow:5px 5px 0 var(--coral)!important}
+#after-hours .character-card.moth{box-shadow:5px 5px 0 var(--cyan)!important}
+#after-hours .character-card strong{color:var(--night)!important}
+#about{background:#fff!important}
+#about .founder h2{color:var(--indigo)!important}
+#about .founder-more{border-top:1px solid #c9c4df;border-bottom:1px solid #c9c4df}
+#about .founder-more summary{color:var(--indigo)!important}
+#faq{background:#f1efff!important}
+#faq .faq details{background:#fff!important;border:1px solid #d2cbea!important;box-shadow:3px 3px 0 #d5f3f8!important}
+#faq .faq details summary{color:var(--indigo)!important}
+#order{background:#fff0db!important}
+#order .order-intro h2{color:var(--indigo)!important}
+#order .order-form{background:#fff!important;border:2px solid #111!important;box-shadow:6px 6px 0 var(--violet)!important}
+#order .form-step{border-color:#d8d2ea!important}
+#order .demo-note{background:#f0edff!important;border-left:4px solid var(--violet)!important}
+#order .trust{background:#fff!important;border-top:1px solid #d6d1e5!important}
+#order .trust span{color:var(--indigo)!important}
+#intake,#done{background:#f0edff!important;color:var(--night)!important}
+#intake .panel,#done .panel{background:#fff!important;border:2px solid #111!important;box-shadow:6px 6px 0 var(--cyan)!important}
+#intake .ritual-option{background:#fff!important;border:1px solid #c9c3df!important}
+#intake .ritual-option:has(input:checked),#workflow .ritual-option:has(input:checked),.choice:has(input:checked){background:#fff5dc!important;border-color:var(--coral)!important;box-shadow:inset 4px 0 var(--coral)!important}
+#intake .progress span,#workflow .progress span{background:var(--violet)!important;border:1px solid #111!important}
+.footer{background:#0b102b!important;color:#fff!important;border-top:4px solid var(--coral)!important}
 .footer .brand,.footer a,.footer p,.footer .eyebrow,.footer .copyright{color:#fff!important}
+.footer .eyebrow{color:var(--gold)!important}
 .footer .copyright{border-color:#ffffff55!important}
-@media(max-width:720px){.hero-art{min-height:380px!important}.quote{background-position:center 58%!important;padding:38px 22px!important}}
+.footer a:hover{color:var(--cyan)!important}
+@media(max-width:720px){
+ #expect .question-guide>div:first-child{border-right:0;border-bottom:1px solid #d8d1ed;padding-bottom:18px}
+ #hero .hero-art,.hero-art{min-height:380px!important}
+ #ongoing .sub-grid{gap:20px}
+}
 @media(prefers-reduced-motion:reduce){.button{transition:none!important}}
 </style></head>
 <body><svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden"><defs><filter id="argent-preview-colour" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".31 .27 .17 0 .10  .17 .33 .27 0 .08  .27 .32 .30 0 .14  0 0 0 1 0"/></filter></defs></svg>
