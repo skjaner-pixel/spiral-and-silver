@@ -235,8 +235,12 @@ async function authorize(request, env) {
     verificationStage = 'fetch-signing-keys';
     const certsResponse = await fetch(`${issuer}/cdn-cgi/access/certs`, {
       headers: { Accept: 'application/json' },
-      redirect: 'error',
+      // Manual mode works on older Worker compatibility dates and never follows redirects.
+      redirect: 'manual',
     });
+    if (certsResponse.status >= 300 && certsResponse.status < 400) {
+      return { ok: false, reason: 'signing-keys-unexpected-redirect' };
+    }
     if (!certsResponse.ok) {
       return { ok: false, reason: `signing-keys-unavailable-${certsResponse.status}` };
     }
