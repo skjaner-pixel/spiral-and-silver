@@ -324,14 +324,16 @@ async function sendReadingRequest(request,env) {
   if(env.REQUEST_RATE_LIMIT) {
     try {const result=await env.REQUEST_RATE_LIMIT.limit({key:request.headers.get('CF-Connecting-IP')||'unknown'});if(!result.success)return jsonReply({ok:false},429)}catch{return jsonReply({ok:false},503)}
   }
-  const to='tarot@spiralandsilver.com';
-  if(!emailPattern.test(to)||!env.REQUEST_MAIL) return jsonReply({ok:false},503);
+  // Default to the public business address. If it forwards to another mailbox,
+  // REQUEST_EMAIL may be set privately to that mailbox's verified destination.
+  const to=String(env.REQUEST_EMAIL||'tarot@spiralandsilver.com').trim();
+  if(!emailPattern.test(to)||!env.REQUEST_MAIL) { console.warn('Reading request email binding or destination unavailable'); return jsonReply({ok:false},503); }
   const packageName=requestPackages[data.reading];
   const message=['New Spiral & Silver reading request','Reading: '+packageName+' (CA$'+requestPrices[data.reading]+(data.reading==='silver'?'/month':'')+')','Name: '+data.name,'Reply email: '+data.email,'Recipient: '+data.recipient,'Chapter: '+data.chapter,'Question: '+data.question,'In your own words: '+(explore||'Not provided'),'Tone: '+data.tone,'Closing reflection: '+data.closing,'Confirmed age 18+ and consent to email.',...(['phone','video'].includes(data.reading)?['Please follow up by email to arrange the live session.']:[])].join('\n');
   try {
     await env.REQUEST_MAIL.send({to,from:'tarot@spiralandsilver.com',replyTo:data.email,subject:'New reading request — '+packageName,text:message});
     return jsonReply({ok:true});
-  } catch {return jsonReply({ok:false},503)}
+  } catch(error) { const code=typeof error?.code==='string'&&/^E_[A-Z0-9_]{1,80}$/.test(error.code)?error.code:'send-failed'; console.warn('Reading request email delivery:',code); return jsonReply({ok:false},503); }
 }
 
 export default {
