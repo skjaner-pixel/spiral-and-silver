@@ -40,7 +40,7 @@
       "group": "Process",
       "label": "Introduction",
       "selector": "#how .section-head p",
-      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. You receive a personal written interpretation to reflect on in your own time."
+      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. Choose a personal written interpretation, or a private live conversation by phone or video."
     },
     {
       "id": "text7",
@@ -68,7 +68,7 @@
       "group": "Process",
       "label": "Step 4 title",
       "selector": "#how .step:nth-child(4) h3",
-      "initial": "Open your letter."
+      "initial": "Reflect together."
     },
     {
       "id": "text11",
@@ -187,7 +187,7 @@
       "group": "FAQ",
       "label": "Answer 2",
       "selector": "#faq details:nth-of-type(2) p",
-      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. You receive a personal written interpretation to reflect on in your own time."
+      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. Choose a personal written interpretation, or a private live conversation by phone or video."
     },
     {
       "id": "text28",
@@ -229,7 +229,7 @@
       "group": "FAQ",
       "label": "Answer 5",
       "selector": "#faq details:nth-of-type(5) p",
-      "initial": "I aim to deliver readings within two business days of confirming your request. I will confirm timing by email."
+      "initial": "I aim to deliver written readings within two business days of confirming your request. For phone or video readings, I will contact you by email to arrange a session."
     },
     {
       "id": "text34",

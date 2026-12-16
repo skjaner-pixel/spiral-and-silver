@@ -297,7 +297,8 @@ async function authorize(request, env) {
 }
 
 
-const requestPackages={glimpse:'The Glimpse',thread:'The Thread',mirror:'The Mirror',spiral:'The Spiral',silver:'The Silver Thread',turning:'The Turning'};
+const requestPackages={glimpse:'The Glimpse',thread:'The Thread',mirror:'The Mirror',spiral:'The Spiral',silver:'The Silver Thread',turning:'The Turning',phone:'Phone reading',video:'Video reading'};
+const requestPrices={glimpse:7,thread:14,mirror:22,spiral:32,silver:25,turning:39,phone:150,video:225};
 const jsonReply=(body,status=200)=>reply(JSON.stringify(body),status,'application/json; charset=utf-8');
 const emailPattern=/^[^\s@<>\r\n]+@[^\s@<>\r\n]+\.[^\s@<>\r\n]+$/;
 async function sendReadingRequest(request,env) {
@@ -317,14 +318,16 @@ async function sendReadingRequest(request,env) {
     if(typeof data[key]!=='string' || !data[key].trim() || data[key].length>max || /[\r\n\u0000]/.test(data[key])) return jsonReply({ok:false},400);
     data[key]=data[key].trim();
   }
+  const explore=typeof data.explore==='string'?data.explore.trim():'';
+  if((data.explore!==undefined&&typeof data.explore!=='string')||explore.length>400||/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(explore)||(data.question==='Personal question'&&!explore)) return jsonReply({ok:false},400);
   if(!emailPattern.test(data.email)) return jsonReply({ok:false},400);
   if(env.REQUEST_RATE_LIMIT) {
     try {const result=await env.REQUEST_RATE_LIMIT.limit({key:request.headers.get('CF-Connecting-IP')||'unknown'});if(!result.success)return jsonReply({ok:false},429)}catch{return jsonReply({ok:false},503)}
   }
-  const to=String(env.REQUEST_EMAIL||'tarot@spiralandsilver.com').trim();
+  const to='tarot@spiralandsilver.com';
   if(!emailPattern.test(to)||!env.REQUEST_MAIL) return jsonReply({ok:false},503);
   const packageName=requestPackages[data.reading];
-  const message=['New Spiral & Silver reading request','Reading: '+packageName,'Name: '+data.name,'Reply email: '+data.email,'Recipient: '+data.recipient,'Chapter: '+data.chapter,'Question: '+data.question,'Tone: '+data.tone,'Closing reflection: '+data.closing,'Confirmed age 18+ and consent to email.'].join('\n');
+  const message=['New Spiral & Silver reading request','Reading: '+packageName+' (CA$'+requestPrices[data.reading]+(data.reading==='silver'?'/month':'')+')','Name: '+data.name,'Reply email: '+data.email,'Recipient: '+data.recipient,'Chapter: '+data.chapter,'Question: '+data.question,'In your own words: '+(explore||'Not provided'),'Tone: '+data.tone,'Closing reflection: '+data.closing,'Confirmed age 18+ and consent to email.',...(['phone','video'].includes(data.reading)?['Please follow up by email to arrange the live session.']:[])].join('\n');
   try {
     await env.REQUEST_MAIL.send({to,from:'tarot@spiralandsilver.com',replyTo:data.email,subject:'New reading request — '+packageName,text:message});
     return jsonReply({ok:true});
