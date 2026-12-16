@@ -1,4 +1,4 @@
-import { studio, editor } from './private-pages.js';
+import { editor } from './private-pages.js';
 
 const headers = {
   'Cache-Control': 'no-store, private',
@@ -296,6 +296,41 @@ async function authorize(request, env) {
   }
 }
 
+
+const requestPackages={glimpse:'The Glimpse',thread:'The Thread',mirror:'The Mirror',spiral:'The Spiral',silver:'The Silver Thread',turning:'The Turning'};
+const jsonReply=(body,status=200)=>reply(JSON.stringify(body),status,'application/json; charset=utf-8');
+const emailPattern=/^[^\s@<>\r\n]+@[^\s@<>\r\n]+\.[^\s@<>\r\n]+$/;
+async function sendReadingRequest(request,env) {
+  if (request.method!=='POST') return jsonReply({ok:false},405);
+  if (request.headers.get('Origin')!==new URL(request.url).origin || !request.headers.get('Content-Type')?.startsWith('application/json')) return jsonReply({ok:false},403);
+  let data;
+  try {
+    const reader=request.body?.getReader();
+    if(!reader) return jsonReply({ok:false},400);
+    let size=0; const decoder=new TextDecoder(); let raw='';
+    for(;;){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>6000){await reader.cancel();return jsonReply({ok:false},413)}raw+=decoder.decode(value,{stream:true})}
+    raw+=decoder.decode();data=JSON.parse(raw);
+  } catch {return jsonReply({ok:false},400)}
+  if(!data || typeof data!=='object' || data.website || data.adult!==true || data.consent!==true || !Object.hasOwn(requestPackages,data.reading)) return jsonReply({ok:false},400);
+  const fields={name:40,email:150,recipient:30,chapter:100,question:300,tone:60,closing:90};
+  for(const [key,max] of Object.entries(fields)) {
+    if(typeof data[key]!=='string' || !data[key].trim() || data[key].length>max || /[\r\n\u0000]/.test(data[key])) return jsonReply({ok:false},400);
+    data[key]=data[key].trim();
+  }
+  if(!emailPattern.test(data.email)) return jsonReply({ok:false},400);
+  if(env.REQUEST_RATE_LIMIT) {
+    try {const result=await env.REQUEST_RATE_LIMIT.limit({key:request.headers.get('CF-Connecting-IP')||'unknown'});if(!result.success)return jsonReply({ok:false},429)}catch{return jsonReply({ok:false},503)}
+  }
+  const to=String(env.REQUEST_EMAIL||'').trim();
+  if(!emailPattern.test(to)||!env.REQUEST_MAIL) return jsonReply({ok:false},503);
+  const packageName=requestPackages[data.reading];
+  const message=['New Spiral & Silver reading request','Reading: '+packageName,'Name: '+data.name,'Reply email: '+data.email,'Recipient: '+data.recipient,'Chapter: '+data.chapter,'Question: '+data.question,'Tone: '+data.tone,'Closing reflection: '+data.closing,'Confirmed age 18+ and consent to email.'].join('\n');
+  try {
+    await env.REQUEST_MAIL.send({to,from:'tarot@spiralandsilver.com',replyTo:data.email,subject:'New reading request — '+packageName,text:message});
+    return jsonReply({ok:true});
+  } catch {return jsonReply({ok:false},503)}
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -313,9 +348,10 @@ export default {
       return serveDeckImage(request, env, decodedPath.slice(1));
     }
 
+    if (path === '/api/reading-request') return sendReadingRequest(request, env);
+    if (['/studio','/studio.html','/reader-studio','/reader-studio.html','/admin/studio','/admin'].includes(path)) return reply('Reader’s Studio has been retired.', 410);
+
     const aliases = {
-      '/studio': '/admin/studio',
-      '/studio.html': '/admin/studio',
       '/editor': '/admin/editor',
       '/editor.html': '/admin/editor',
     };
@@ -344,9 +380,6 @@ export default {
         );
       }
 
-      if (path === '/admin' || path === '/admin/studio') {
-        return reply(request.method === 'HEAD' ? null : studio, 200, 'text/html; charset=utf-8');
-      }
       if (path === '/admin/editor') {
         return reply(request.method === 'HEAD' ? null : editor, 200, 'text/html; charset=utf-8');
       }
