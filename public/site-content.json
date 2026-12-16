@@ -40,7 +40,7 @@
       "group": "Process",
       "label": "Introduction",
       "selector": "#how .section-head p",
-      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. Choose a personal written interpretation, or a private live conversation by phone or video."
+      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. Receive a personal written reading, with the option to add a private phone or video conversation to an individual reading."
     },
     {
       "id": "text7",
@@ -187,7 +187,7 @@
       "group": "FAQ",
       "label": "Answer 2",
       "selector": "#faq details:nth-of-type(2) p",
-      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. Choose a personal written interpretation, or a private live conversation by phone or video."
+      "initial": "Every reading begins with a randomly drawn spread from Spiral Horizons Tarot. We explore the imagery alongside your question, looking for connections, overlooked perspectives and possibilities worth considering. Receive a personal written reading, with the option to add a private phone or video conversation to an individual reading."
     },
     {
       "id": "text28",

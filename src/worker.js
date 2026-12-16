@@ -297,8 +297,10 @@ async function authorize(request, env) {
 }
 
 
-const requestPackages={glimpse:'The Glimpse',thread:'The Thread',mirror:'The Mirror',spiral:'The Spiral',silver:'The Silver Thread',turning:'The Turning',phone:'Phone reading',video:'Video reading'};
-const requestPrices={glimpse:7,thread:14,mirror:22,spiral:32,silver:25,turning:39,phone:150,video:225};
+const requestPackages={glimpse:'The Glimpse',thread:'The Thread',mirror:'The Mirror',spiral:'The Spiral',silver:'The Silver Thread',turning:'The Turning'};
+const requestPrices={glimpse:7,thread:14,mirror:22,spiral:32,silver:25,turning:39};
+const requestFormats={report:{name:'Written report only',price:0},phone:{name:'Written report + phone reading',price:150},video:{name:'Written report + video reading',price:200}};
+const individualPackageIds=new Set(['glimpse','thread','mirror','spiral']);
 const jsonReply=(body,status=200)=>reply(JSON.stringify(body),status,'application/json; charset=utf-8');
 const emailPattern=/^[^\s@<>\r\n]+@[^\s@<>\r\n]+\.[^\s@<>\r\n]+$/;
 async function sendReadingRequest(request,env) {
@@ -313,6 +315,9 @@ async function sendReadingRequest(request,env) {
     raw+=decoder.decode();data=JSON.parse(raw);
   } catch {return jsonReply({ok:false},400)}
   if(!data || typeof data!=='object' || data.website || data.adult!==true || data.consent!==true || !Object.hasOwn(requestPackages,data.reading)) return jsonReply({ok:false},400);
+  const format=data.format===undefined?'report':data.format;
+  if(typeof format!=='string'||!Object.hasOwn(requestFormats,format)||(!individualPackageIds.has(data.reading)&&format!=='report')) return jsonReply({ok:false},400);
+  const delivery=requestFormats[format];
   const fields={name:40,email:150,recipient:30,chapter:100,question:300,tone:60,closing:90};
   for(const [key,max] of Object.entries(fields)) {
     if(typeof data[key]!=='string' || !data[key].trim() || data[key].length>max || /[\r\n\u0000]/.test(data[key])) return jsonReply({ok:false},400);
@@ -329,9 +334,9 @@ async function sendReadingRequest(request,env) {
   const to=String(env.REQUEST_EMAIL||'tarot@spiralandsilver.com').trim();
   if(!emailPattern.test(to)||!env.REQUEST_MAIL) { console.warn('Reading request email binding or destination unavailable'); return jsonReply({ok:false},503); }
   const packageName=requestPackages[data.reading];
-  const message=['New Spiral & Silver reading request','Reading: '+packageName+' (CA$'+requestPrices[data.reading]+(data.reading==='silver'?'/month':'')+')','Name: '+data.name,'Reply email: '+data.email,'Recipient: '+data.recipient,'Chapter: '+data.chapter,'Question: '+data.question,'In your own words: '+(explore||'Not provided'),'Tone: '+data.tone,'Closing reflection: '+data.closing,'Confirmed age 18+ and consent to email.',...(['phone','video'].includes(data.reading)?['Please follow up by email to arrange the live session.']:[])].join('\n');
+  const message=['New Spiral & Silver reading request','Reading: '+packageName+' (CA$'+requestPrices[data.reading]+(data.reading==='silver'?'/month':'')+')','Format: '+delivery.name,'Live add-on: CA$'+delivery.price,'Total: CA$'+(requestPrices[data.reading]+delivery.price)+(data.reading==='silver'?'/month':''),'Name: '+data.name,'Reply email: '+data.email,'Recipient: '+data.recipient,'Chapter: '+data.chapter,'Question: '+data.question,'In your own words: '+(explore||'Not provided'),'Tone: '+data.tone,'Closing reflection: '+data.closing,'Confirmed age 18+ and consent to email.',...(format!=='report'?['Please follow up by email to arrange the live session.']:[])].join('\n');
   try {
-    await env.REQUEST_MAIL.send({to,from:'tarot@spiralandsilver.com',replyTo:data.email,subject:'New reading request — '+packageName,text:message});
+    await env.REQUEST_MAIL.send({to,from:'tarot@spiralandsilver.com',replyTo:data.email,subject:'New reading request — '+packageName+(format!=='report'?' / '+format:''),text:message});
     return jsonReply({ok:true});
   } catch(error) { const code=typeof error?.code==='string'&&/^E_[A-Z0-9_]{1,80}$/.test(error.code)?error.code:'send-failed'; console.warn('Reading request email delivery:',code); return jsonReply({ok:false},503); }
 }
