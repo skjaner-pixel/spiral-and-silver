@@ -321,7 +321,7 @@ async function sendReadingRequest(request,env) {
   if(env.REQUEST_RATE_LIMIT) {
     try {const result=await env.REQUEST_RATE_LIMIT.limit({key:request.headers.get('CF-Connecting-IP')||'unknown'});if(!result.success)return jsonReply({ok:false},429)}catch{return jsonReply({ok:false},503)}
   }
-  const to=String(env.REQUEST_EMAIL||'').trim();
+  const to=String(env.REQUEST_EMAIL||'tarot@spiralandsilver.com').trim();
   if(!emailPattern.test(to)||!env.REQUEST_MAIL) return jsonReply({ok:false},503);
   const packageName=requestPackages[data.reading];
   const message=['New Spiral & Silver reading request','Reading: '+packageName,'Name: '+data.name,'Reply email: '+data.email,'Recipient: '+data.recipient,'Chapter: '+data.chapter,'Question: '+data.question,'Tone: '+data.tone,'Closing reflection: '+data.closing,'Confirmed age 18+ and consent to email.'].join('\n');
