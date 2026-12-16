@@ -215,7 +215,7 @@
       "group": "FAQ",
       "label": "Answer 4",
       "selector": "#faq details:nth-of-type(4) p",
-      "initial": "The planned service will give you the option to connect new readings to themes and insights from previous ones, allowing your correspondence to evolve with you. Alternatively, you can begin each reading anew. Your history is yours to keep or let go. Optional reading-history retention and data-deletion requests will be supported once secure customer storage and privacy procedures are in place. These features are not available in this preview; please do not enter real personal information."
+      "initial": "If you would like a new reading to connect to a previous one, mention it when we correspond by email. Otherwise, each reading can begin anew."
     },
     {
       "id": "text32",
@@ -229,7 +229,7 @@
       "group": "FAQ",
       "label": "Answer 5",
       "selector": "#faq details:nth-of-type(5) p",
-      "initial": "The proposed standard turnaround is two business days, subject to confirmation at launch. The current website is a prototype and does not accept real orders."
+      "initial": "I aim to deliver readings within two business days of confirming your request. I will confirm timing by email."
     },
     {
       "id": "text34",
@@ -243,7 +243,7 @@
       "group": "FAQ",
       "label": "Answer 6",
       "selector": "#faq details:nth-of-type(6) p",
-      "initial": "Payment processing, cancellation, refund and renewal terms will be finalized before launch. No payments or recurring subscriptions can be created through this preview."
+      "initial": "Requests are sent by email. I will confirm availability, pricing and any payment arrangements directly before you commit to a reading. No charges or subscriptions are created on this website."
     },
     {
       "id": "text36",
