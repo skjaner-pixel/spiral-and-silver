@@ -138,7 +138,7 @@
       "group": "About",
       "label": "Biography",
       "selector": "#about > .founder > p:first-of-type",
-      "initial": "I'm Sally, the founder of Spiral & Silver. My background in human-centred research has shaped my fascination with what lies beneath the surface: the stories we tell ourselves, the patterns we return to and the things we haven't yet thought to question."
+      "initial": "I'm Sally, the founder of Spiral & Silver. My background in person-centred research has shaped my fascination with what lies beneath the surface: the stories we tell ourselves, the patterns we return to and the things we haven't yet thought to question."
     },
     {
       "id": "text21",
