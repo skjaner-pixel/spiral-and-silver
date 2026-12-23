@@ -358,6 +358,8 @@ export default {
       return serveDeckImage(request, env, decodedPath.slice(1));
     }
 
+    if (['/comics','/comics.html'].includes(path) || /^\/episode-0[123]-[^/]+\.webp$/.test(path)) return reply('Not found', 410);
+
     if (path === '/api/reading-request') return sendReadingRequest(request, env);
     if (['/studio','/studio.html','/reader-studio','/reader-studio.html','/admin/studio','/admin'].includes(path)) return reply('Reader’s Studio has been retired.', 410);
 
