@@ -354,6 +354,11 @@ export default {
       return reply('Invalid URL', 400);
     }
 
+    // Retire the older Strength face without changing the rest of the bundled deck.
+    if (path === '/horizons/rws_tarot_08_strength.webp') {
+      return new Response(null, { status: 302, headers: { Location: '/cards/strength-refined.webp', 'Cache-Control': 'no-store' } });
+    }
+
     if (/^\/horizons\/[A-Za-z0-9_-]+\.webp$/i.test(decodedPath)) {
       return serveDeckImage(request, env, decodedPath.slice(1));
     }
