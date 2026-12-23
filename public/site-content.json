@@ -5,28 +5,28 @@
       "group": "Homepage",
       "label": "Headline",
       "selector": ".hero h1",
-      "initial": "See what comes to light after dark."
+      "initial": "Tarot for professionals. Insight, not prediction."
     },
     {
       "id": "text2",
       "group": "Homepage",
       "label": "Introduction",
       "selector": ".hero p",
-      "initial": "Spiral & Silver is tarot for the things we haven't quite found the words for. The feelings beneath the surface, the questions we keep returning to, and the possibilities we haven't yet considered. A chance to look closer, think differently and live a little more boldly."
+      "initial": "Tarot-inspired guidance for navigating career crossroads, relationships and life's bigger questions. A considered perspective from a fellow professional who brings analytical thinking to symbolic reflection."
     },
     {
       "id": "text3",
       "group": "Homepage",
       "label": "Eyebrow",
       "selector": ".hero .eyebrow",
-      "initial": "Spiral & Silver · Tarot after dark"
+      "initial": "Spiral & Silver · Reflective guidance for work and life"
     },
     {
       "id": "text4",
       "group": "Homepage",
       "label": "Small note",
       "selector": ".hero-note",
-      "initial": "Curiosity. Courage. A life fully lived."
+      "initial": "Private, personalized readings. No belief in fortune-telling required."
     },
     {
       "id": "text5",
@@ -131,21 +131,21 @@
       "group": "About",
       "label": "Heading",
       "selector": "#about > .founder > h2",
-      "initial": "Life is worth getting curious about."
+      "initial": "Meet the founder. Where curiosity meets intuition."
     },
     {
       "id": "text20",
       "group": "About",
       "label": "Biography",
       "selector": "#about > .founder > p:first-of-type",
-      "initial": "I'm Sally, the founder of Spiral & Silver. My background in person-centred research has shaped my fascination with what lies beneath the surface: the stories we tell ourselves, the patterns we return to and the things we haven't yet thought to question."
+      "initial": "I'm Sally, the founder of Spiral & Silver and a fellow professional. My background is in person-centred research, insights and strategy — exploring human experiences, identifying patterns and making sense of complex information. I created Spiral & Silver for people who value critical thinking but also want a more imaginative, personal way to reflect on life's questions."
     },
     {
       "id": "text21",
       "group": "About",
       "label": "Brand philosophy",
       "selector": "#the-spiral > p:nth-of-type(1)",
-      "initial": "The spiral represents the resilience of the human spirit and our capacity to keep growing, even when life takes us back to familiar places. Silver evokes the light that makes things visible after dark. Together, they are also the names of our two companions: Spiral, a white cat, and Silver, a black moth."
+      "initial": "The spiral represents the resilience of the human spirit and our capacity to keep growing, even when life takes us back to familiar places. Silver evokes the light that makes things visible after dark. Together, they represent the possibility of seeing familiar questions in a different light."
     },
     {
       "id": "text22",
